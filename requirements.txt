@@ -1,0 +1,16 @@
+# Python 3.12. Install PyTorch for your GPU FIRST (see README), then:  pip install -r requirements.txt
+# Versions are the ones we ran with (torch 2.9.1 + ROCm 7.2.1 on an AMD Radeon RX 7800 XT, Windows).
+transformers==5.23.0
+accelerate==1.15.0
+diffusers==0.43.0
+peft==0.22.0
+safetensors==0.8.0
+huggingface_hub==2.4.0
+scikit-learn==1.9.1
+numpy==2.5.5
+pillow==13.0.0
+python-dotenv==1.2.4
+gradio==6.33.0
+
+# Optional: only for  portraits.py --hands=fix  (hand redrawing, not part of the final setup)
+# ultralytics==8.4.230
