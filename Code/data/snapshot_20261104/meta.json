@@ -1,0 +1,19 @@
+{
+  "source": "https://deadlock.wiki",
+  "api": "https://deadlock.wiki/api.php",
+  "snapshot_utc": "2026-11-04T12:06:15+00:00",
+  "generator": "MediaWiki 1.46.2",
+  "root_category": "Lore",
+  "categories_crawled": [
+    "Lore",
+    "Lore:Animated objects",
+    "Lore:Assholes",
+    "Lore:Gods",
+    "Lore:Humans",
+    "Lore:Undead",
+    "Lore:Vampires"
+  ],
+  "n_lore_pages": 91,
+  "n_base_pages": 44,
+  "licence": "Text: CC BY-SA 4.0, The Deadlock Wiki contributors. Deadlock is a trademark of Valve Corporation."
+}

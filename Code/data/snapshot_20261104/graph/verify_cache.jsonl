@@ -1,0 +1,639 @@
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Apollo was born in or comes from Ixia.", "evidence_key": "7cc3d4191e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Apollo currently lives in Ixia.", "evidence_key": "7cc3d4191e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Doorman works for or at Baroness Hotel.", "evidence_key": "a7cb31de6e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Doorman currently lives in Baroness Hotel.", "evidence_key": "a7cb31de6e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Shelly Fisher created Bebop.", "evidence_key": "c6fd5bd912", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Deadman Danny works for or at Fairfax Industries.", "evidence_key": "d62bd25d9a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Deadman Danny is a member of Fairfax Industries.", "evidence_key": "d62bd25d9a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "McGinnis works for or at Fairfax Industries.", "evidence_key": "e6d73d3f04", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Pocket works for or at Fairfax Industries.", "evidence_key": "38ab50e574", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Lich is the mentor or teacher of Graves.", "evidence_key": "43e464dbd3", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Grey Talon is a member of The Baxter Society.", "evidence_key": "be56e43fcf", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Hank works for or at Infernus.", "evidence_key": "30e72ab214", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Infernus works for or at Hank.", "evidence_key": "30e72ab214", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Haze is a member of Occult Security and Investigation Commission.", "evidence_key": "21e7eb1b17", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Haze works for or at Occult Security and Investigation Commission.", "evidence_key": "21e7eb1b17", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lady Geist currently lives in Jezebel's.", "evidence_key": "f215c3e7ae", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lady Geist works for or at Oathkeeper.", "evidence_key": "f69c905ec0", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Oathkeeper works for or at Lady Geist.", "evidence_key": "f69c905ec0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lady Geist serves, worships or made a pact with Patron.", "evidence_key": "1f0938fc60", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Maximilian Fairfax works for or at McGinnis.", "evidence_key": "075ef58941", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "McGinnis works for or at Maximilian Fairfax.", "evidence_key": "075ef58941", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Maximilian Fairfax is the mentor or teacher of McGinnis.", "evidence_key": "075ef58941", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Paradox is a member of Paradox Organization.", "evidence_key": "a20df224b0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Yamato leads or founded Seventh Moon.", "evidence_key": "469da678e5", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Shiv is a member of The Baxter Society.", "evidence_key": "b9988b85d7", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Viscous currently lives in The Deep.", "evidence_key": "7dac0bc66e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mirage works for or at Nashala Dion.", "evidence_key": "05dfffe880", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Calico is a member of The Baxter Society.", "evidence_key": "cd56a33e6e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Pocket is an enemy of Mina.", "evidence_key": "a9a215e4c1", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Grey Talon is the mentor or teacher of Shiv.", "evidence_key": "b319615229", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Maximilian Fairfax leads or founded Fairfax Industries.", "evidence_key": "a7daae0acf", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Hank owns or is the heir of Jezebel's.", "evidence_key": "c27d005553", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Rabies Ronnie works for or at Rat King.", "evidence_key": "88f70e6340", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Vyper is a member of The Mendoza Syndicate.", "evidence_key": "dd764cff0d", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Apollo works for or at Blackmore Academy.", "evidence_key": "db87d8e179", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Apollo currently lives in Blackmore Academy.", "evidence_key": "db87d8e179", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Billy is or was romantically involved with Vyper.", "evidence_key": "74961ab3a0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Graves currently lives in Blackmore Academy.", "evidence_key": "f8e1d1cea7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Maximilian Fairfax is the mentor or teacher of Deadman Danny.", "evidence_key": "df06a56a19", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Deadman Danny is a relative of Maximilian Fairfax.", "evidence_key": "df06a56a19", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Deadman Danny is a rival of McGinnis.", "evidence_key": "2fd6cbf537", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Dynamo is a friend of Maximilian Fairfax.", "evidence_key": "5786f82422", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Johann Geist Jr. killed Patron.", "evidence_key": "c32c910b41", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Patron killed Johann Geist Jr..", "evidence_key": "c32c910b41", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mo & Krill is a member of The Tunnel Rats.", "evidence_key": "632b20b06a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mo & Krill works for or at The Tunnel Rats.", "evidence_key": "632b20b06a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Solomon is the mentor or teacher of Chess Players.", "evidence_key": "2ebfcfd48e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Holliday works for or at Occult Security and Investigation Commission.", "evidence_key": "d57444e072", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Occult Security and Investigation Commission works for or at Holliday.", "evidence_key": "d57444e072", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Wraith works for or at The Mendoza Syndicate.", "evidence_key": "d7b765110d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Mendoza Syndicate works for or at Wraith.", "evidence_key": "d7b765110d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Apollo works for or at Cursed Apple.", "evidence_key": "7c1e01e9ee", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Graves is a friend of Apollo.", "evidence_key": "f4fee8e263", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lady Geist took part in Maelstrom.", "evidence_key": "68cdf138fb", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lady Geist is the mentor or teacher of Mina.", "evidence_key": "313f322adf", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mina currently lives in Blackmore Academy.", "evidence_key": "a3c9a3e11a", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mirage works for or at Djinn.", "evidence_key": "9945c826a7", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Vindicta took part in Maelstrom.", "evidence_key": "f57ffb29ef", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mo & Krill works for or at The Mendoza Syndicate.", "evidence_key": "e97387ec4b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Mendoza Syndicate works for or at Mo & Krill.", "evidence_key": "e97387ec4b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Municipal Coven owns or is the heir of Soul Urn.", "evidence_key": "d4f0e286fa", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Shelly Fisher created Solomon.", "evidence_key": "487a4217a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Solomon created Shelly Fisher.", "evidence_key": "487a4217a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Silver knows Abrams.", "evidence_key": "aef897367e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lady Geist works for or at Baroness Hotel.", "evidence_key": "ea3863a968", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Silver works for or at Baroness Hotel.", "evidence_key": "854adc46ef", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Celeste is a rival of Wraith.", "evidence_key": "28849ee9ba", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Cursed Apple is located in United States of America.", "evidence_key": "3e55c7fd32", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Fairfax Industries works for or at United States of America.", "evidence_key": "eda6d325ae", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Graves is the mentor or teacher of Liches.", "evidence_key": "b212f4d1d8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Liches is the mentor or teacher of Graves.", "evidence_key": "b212f4d1d8", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Grey Talon took part in Maelstrom.", "evidence_key": "c47e477fd8", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Seven is an enemy of Haze.", "evidence_key": "1d6aaf4781", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Ivy is a friend of Paige.", "evidence_key": "6575c7bb0f", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mikhail was born in or comes from Ixia.", "evidence_key": "276e5aed39", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Ixia is located in Outer Planes.", "evidence_key": "5d38534a71", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Paradox is an enemy of Lady Geist.", "evidence_key": "9557bef3b6", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "McGinnis created The Binding of Oathkeeper.", "evidence_key": "819f0f7e6e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Paige is or was romantically involved with Mirage.", "evidence_key": "7cdfa455d7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Paradox works for or at Paradox Museum.", "evidence_key": "926967b36f", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Victor created Victor's creator.", "evidence_key": "298d46de7b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Victor's creator created Victor.", "evidence_key": "298d46de7b", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Apollo works for or at Fairfax Industries.", "evidence_key": "db382fccf7", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Fairfax Industries works for or at Apollo.", "evidence_key": "db382fccf7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin took part in Astral Gates.", "evidence_key": "a7c047fd09", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Baba took part in Maelstrom.", "evidence_key": "1e644ca413", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Calico works for or at Baroness Hotel.", "evidence_key": "1b134ca8fb", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mo & Krill works for or at Baroness Hotel.", "evidence_key": "6700948d63", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Vyper works for or at Baroness Hotel.", "evidence_key": "f8732de1dd", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Nurse Harrow is the mentor or teacher of Curiosity Dealer.", "evidence_key": "b595789200", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Curiosity Dealer is the mentor or teacher of Nurse Harrow.", "evidence_key": "b595789200", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Violet currently lives in Cursed Apple.", "evidence_key": "17af70c0bc", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Dynamo works for or at Occult Security and Investigation Commission.", "evidence_key": "5f87fb0e4e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Occult Security and Investigation Commission works for or at Dynamo.", "evidence_key": "5f87fb0e4e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Fairfax Industries works for or at Haze.", "evidence_key": "033042a445", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Haze works for or at Fairfax Industries.", "evidence_key": "033042a445", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Fairfax Industries works for or at Ixia.", "evidence_key": "f8a96d8724", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Haze took part in Maelstrom.", "evidence_key": "51175f6a52", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Holliday knows Mo & Krill.", "evidence_key": "0a808d88c1", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Infernus works for or at The Mendoza Syndicate.", "evidence_key": "6f79428de9", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Mendoza Syndicate works for or at Infernus.", "evidence_key": "6f79428de9", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Infernus works for or at Vyper.", "evidence_key": "ebb3208532", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Vyper works for or at Infernus.", "evidence_key": "ebb3208532", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mo & Krill works for or at Ixia.", "evidence_key": "e169e7b756", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin works for or at Jezebel's.", "evidence_key": "eb985bd0f5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Silver works for or at Jezebel's.", "evidence_key": "708e9e3b69", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Johann Geist Jr. works for or at Shelly Fisher.", "evidence_key": "8bab538c7d", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin works for or at Lady Geist.", "evidence_key": "82416d3814", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lady Geist works for or at Kelvin.", "evidence_key": "82416d3814", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin is an enemy of Lady Geist.", "evidence_key": "82416d3814", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin works for or at Occult Security and Investigation Commission.", "evidence_key": "cc766f6049", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Occult Security and Investigation Commission works for or at Kelvin.", "evidence_key": "cc766f6049", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin is the mentor or teacher of Paige.", "evidence_key": "0d6c28c2ec", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Paige is the mentor or teacher of Kelvin.", "evidence_key": "0d6c28c2ec", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin is a friend of Paige.", "evidence_key": "0d6c28c2ec", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lady Geist works for or at Occult Security and Investigation Commission.", "evidence_key": "9374151158", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Occult Security and Investigation Commission works for or at Lady Geist.", "evidence_key": "9374151158", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Loch Ness Monster was born in or comes from The Deep.", "evidence_key": "c08ae0d7af", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Seven works for or at Lost Whisper.", "evidence_key": "21c7634916", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Violet took part in Maelstrom.", "evidence_key": "33427130ff", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Warden took part in Maelstrom.", "evidence_key": "9cfabbfafe", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "McGinnis created Oathkeeper.", "evidence_key": "d65d55e445", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Oathkeeper created McGinnis.", "evidence_key": "d65d55e445", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Occult Security and Investigation Commission works for or at United States of America.", "evidence_key": "e68e4f908c", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Doorman currently lives in Outer Planes.", "evidence_key": "1efd68c79a", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Seven is an enemy of Paradox.", "evidence_key": "0e9b69b647", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Viscous serves, worships or made a pact with Patron.", "evidence_key": "f810d3efb0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Solomon is the mentor or teacher of Rat King.", "evidence_key": "c783ccee19", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Vyper works for or at Seventh Moon.", "evidence_key": "b6d0f692ae", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Seventh Moon works for or at Vyper.", "evidence_key": "b6d0f692ae", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Yamato (The Brother) leads or founded Seventh Moon.", "evidence_key": "7c9f63de23", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Sinclair serves, worships or made a pact with Spirits.", "evidence_key": "741933a6ce", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Spirits serves, worships or made a pact with Sinclair.", "evidence_key": "741933a6ce", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Baxter Society works for or at The Doorman.", "evidence_key": "076095a9f5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Doorman works for or at The Baxter Society.", "evidence_key": "076095a9f5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Abrams is a friend of Holliday.", "evidence_key": "5ed109c8d4", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Abrams took part in Maelstrom.", "evidence_key": "4b00c939aa", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Agent Marlowe knows Haze.", "evidence_key": "fd657675eb", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Agent Marlowe is a member of Occult Security and Investigation Commission.", "evidence_key": "d9a153d40d", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Allie Kinkaid works for or at The New York Oracle.", "evidence_key": "a13597b207", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Apollo knows Grey Talon.", "evidence_key": "b4220d6fe5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Apollo took part in Maelstrom.", "evidence_key": "2b134b12c5", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Apollo knows Maximilian Fairfax.", "evidence_key": "f7a33b0795", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Bebop created Baba.", "evidence_key": "902d93a7a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Baba created Bebop.", "evidence_key": "902d93a7a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Ivy works for or at Baroness Hotel.", "evidence_key": "e270cdffdb", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Nashala Dion works for or at Baroness Hotel.", "evidence_key": "bb00a47a41", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Pocket currently lives in Baroness Hotel.", "evidence_key": "fd0ab8344b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The New York Oracle is located in Baroness Hotel.", "evidence_key": "1cd9f2b32b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Victor works for or at Baroness Hotel.", "evidence_key": "241184d230", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Wraith works for or at Baroness Hotel.", "evidence_key": "e270cdffdb", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Bebop took part in Maelstrom.", "evidence_key": "0d1ff8e526", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Bebop serves, worships or made a pact with Patron.", "evidence_key": "7e7737e7ca", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Billy works for or at Ixia.", "evidence_key": "b85daeece5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Billy works for or at Municipal Coven.", "evidence_key": "2a087b392f", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Billy is a friend of Rat King.", "evidence_key": "da14c5d73f", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Father Julian works for or at Black Château.", "evidence_key": "095ab59a47", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Bryce is an enemy of Venator.", "evidence_key": "5bd1e08984", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Calico works for or at Fairfax Industries.", "evidence_key": "b55f8a2580", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Fairfax Industries works for or at Calico.", "evidence_key": "b55f8a2580", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Captain Murphy works for or at Occult Security and Investigation Commission.", "evidence_key": "de114300cc", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Captain Murphy is an enemy of Warden.", "evidence_key": "f555abb62c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Captain Murphy knows Wraith.", "evidence_key": "9f8bf0be7b", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Celeste knows Haze.", "evidence_key": "09224a070b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Celeste knows Violet.", "evidence_key": "f59ee6a871", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Cinnamon is an enemy of Paige.", "evidence_key": "8cbcb94bcc", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Curiosity Dealer works for or at Ivy.", "evidence_key": "55d82cb830", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Ivy works for or at Curiosity Dealer.", "evidence_key": "55d82cb830", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Drifter works for or at Cursed Apple.", "evidence_key": "e5c5a552f8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Graves currently lives in Cursed Apple.", "evidence_key": "1020880905", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Rats currently lives in Cursed Apple.", "evidence_key": "20996fd250", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Deadman Danny took part in Maelstrom.", "evidence_key": "6b5900d976", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Drifter took part in Maelstrom.", "evidence_key": "daed7830d0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Drifter knows Violet.", "evidence_key": "592aa73f12", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Drifter knows Vyper.", "evidence_key": "c35bf31cae", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Dynamo works for or at Paradox Museum.", "evidence_key": "027f11d706", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Dynamo is the mentor or teacher of Seven.", "evidence_key": "63fe251952", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Seven is the mentor or teacher of Dynamo.", "evidence_key": "63fe251952", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Dynamo is an ally of The Baxter Society.", "evidence_key": "fdb00bd120", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lady Geist works for or at Fairfax Industries.", "evidence_key": "6a7f21f74d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Fairfax Industries works for or at Lady Geist.", "evidence_key": "6a7f21f74d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mina knows Fairfax Industries.", "evidence_key": "c38c1b66b4", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Shelly Fisher works for or at Fairfax Industries.", "evidence_key": "89ddaf16a4", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Familiars works for or at Vindicta.", "evidence_key": "46ce536b1a", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Vindicta works for or at Familiars.", "evidence_key": "46ce536b1a", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Graves knows Paige.", "evidence_key": "44c5a3737a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Graves works for or at Patron.", "evidence_key": "8aa094e0dd", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Graves knows Seven.", "evidence_key": "c9e4f1bbd8", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Grey Talon knows Mo & Krill.", "evidence_key": "4222f48555", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Grey Talon works for or at Patron.", "evidence_key": "fc421cf73b", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Haze knows Macomb.", "evidence_key": "036c5c06c1", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Haze knows Mo & Krill.", "evidence_key": "4222f48555", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Haze serves, worships or made a pact with Patron.", "evidence_key": "07283da57a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Haze knows The Adversary.", "evidence_key": "68fd53783d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Infernus knows The Troubadour.", "evidence_key": "48c67c3ebe", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Ivy took part in Maelstrom.", "evidence_key": "b3a7cf3564", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Ivy works for or at United States of America.", "evidence_key": "dfdee3938c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mo & Krill works for or at Jezebel's.", "evidence_key": "1a7ef583a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Shiv works for or at Jezebel's.", "evidence_key": "d48a132225", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Johann Geist took part in Maelstrom.", "evidence_key": "bb9edb1998", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelsey Evans created Pocket.", "evidence_key": "af837ec3ed", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Pocket created Kelsey Evans.", "evidence_key": "af837ec3ed", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin is a rival of Lash.", "evidence_key": "70173acb7b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin took part in Maelstrom.", "evidence_key": "cdc0deb95f", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Maximilian Fairfax works for or at Kelvin.", "evidence_key": "3a8fbd5917", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin works for or at Maximilian Fairfax.", "evidence_key": "3a8fbd5917", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin serves, worships or made a pact with Patron.", "evidence_key": "61f2550425", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Kelvin works for or at The Baxter Society.", "evidence_key": "576cc71284", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lash is an enemy of Shelly Fisher.", "evidence_key": "0ef066ed17", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lash is an enemy of The New York Oracle.", "evidence_key": "2e87f57f09", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lycanthropes is an enemy of Nurse Harrow.", "evidence_key": "16b7782feb", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Lycanthropes is an enemy of The New York Oracle.", "evidence_key": "ce6fc00adf", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Madame Lapri works for or at The New York Oracle.", "evidence_key": "de70b2ccfc", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The New York Oracle works for or at Madame Lapri.", "evidence_key": "de70b2ccfc", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "McGinnis took part in Maelstrom.", "evidence_key": "cdacb647f8", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mo & Krill took part in Maelstrom.", "evidence_key": "43f8173689", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Shelly Fisher took part in Maelstrom.", "evidence_key": "09e7855f45", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Shiv took part in Maelstrom.", "evidence_key": "7402ab788c", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Silver took part in Maelstrom.", "evidence_key": "fc23c65c5e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Victor took part in Maelstrom.", "evidence_key": "d9645d6272", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Maximilian Fairfax is a friend of Mo & Krill.", "evidence_key": "2a43a62ac7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Maximilian Fairfax works for or at United States of America.", "evidence_key": "bd21dbccb4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "McGinnis is an enemy of Paradox.", "evidence_key": "71d16eebe7", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "McGinnis works for or at Shelly Fisher.", "evidence_key": "89ddaf16a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Shelly Fisher works for or at McGinnis.", "evidence_key": "89ddaf16a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "McGinnis works for or at United States of America.", "evidence_key": "7f14bd7835", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "McGinnis knows Violet.", "evidence_key": "e22151ceb8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Michael Assan knows The New York Oracle.", "evidence_key": "a3a59bc5c9", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Mo & Krill knows The Doorman.", "evidence_key": "857a783990", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Walter Geist created Oathkeeper.", "evidence_key": "e149a1c286", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Occult Security and Investigation Commission works for or at Seventh Moon.", "evidence_key": "fcb713d972", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Seventh Moon works for or at Occult Security and Investigation Commission.", "evidence_key": "fcb713d972", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Viscount Simon Pardoner works for or at Occult Security and Investigation Commission.", "evidence_key": "64eba9151c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Occult Security and Investigation Commission works for or at Viscount Simon Pardoner.", "evidence_key": "64eba9151c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Viscous works for or at Occult Security and Investigation Commission.", "evidence_key": "b7f88ad8d8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Occult Security and Investigation Commission works for or at Viscous.", "evidence_key": "b7f88ad8d8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Vyper works for or at Occult Security and Investigation Commission.", "evidence_key": "7d923c642e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Occult Security and Investigation Commission is an enemy of Yamato.", "evidence_key": "d34c67ed97", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Paige is an enemy of Venator.", "evidence_key": "5bd1e08984", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Vyper works for or at Paradox Museum.", "evidence_key": "23e3ed946e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Vyper works for or at Paradox Organization.", "evidence_key": "7d923c642e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Yamato works for or at Patron.", "evidence_key": "31d6be6fd4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Patron works for or at Yamato.", "evidence_key": "31d6be6fd4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Pocket knows Yamato.", "evidence_key": "9f7d8c54ad", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Solomon is the mentor or teacher of Rem.", "evidence_key": "31e31e7082", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Seventh Moon works for or at United States of America.", "evidence_key": "2d6fef22c8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The Mendoza Syndicate is a rival of The Tunnel Rats.", "evidence_key": "03cb0c1106", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "The New York Oracle works for or at United States of America.", "evidence_key": "931e0c3d2f", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Victor knows Violet.", "evidence_key": "f59ee6a871", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "68fe25af", "statement": "Warden knows Yamato.", "evidence_key": "84d1c53be0", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo was born in or comes from Ixia.", "evidence_key": "7cc3d4191e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo currently lives in Ixia.", "evidence_key": "7cc3d4191e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Mikhail.", "evidence_key": "98dd6f6a70", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Doorman has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "a7cb31de6e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Doorman currently lives in Baroness Hotel.", "evidence_key": "a7cb31de6e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shelly Fisher created Bebop.", "evidence_key": "c6fd5bd912", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shelly Fisher is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Bebop.", "evidence_key": "c6fd5bd912", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Bryce is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Paige.", "evidence_key": "1a511ddb05", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Deadman Danny has a job at, is employed by or is an agent of Fairfax Industries.", "evidence_key": "d62bd25d9a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Deadman Danny is a member of Fairfax Industries.", "evidence_key": "d62bd25d9a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shiv is actively hostile to (fought, hunts, wants to destroy or tried to harm) Drifter.", "evidence_key": "1f88cf0159", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis has a job at, is employed by or is an agent of Fairfax Industries.", "evidence_key": "e6d73d3f04", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Pocket has a job at, is employed by or is an agent of Fairfax Industries.", "evidence_key": "38ab50e574", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries has a job at, is employed by or is an agent of Pocket.", "evidence_key": "38ab50e574", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vindicta is actively hostile to (fought, hunts, wants to destroy or tried to harm) Friends of Humanity.", "evidence_key": "cd77df8833", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Lich is the mentor or teacher of Graves.", "evidence_key": "43e464dbd3", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Grey Talon is a member of The Baxter Society.", "evidence_key": "be56e43fcf", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Hank has a job at, is employed by or is an agent of Infernus.", "evidence_key": "30e72ab214", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Infernus has a job at, is employed by or is an agent of Hank.", "evidence_key": "30e72ab214", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze is a member of Occult Security and Investigation Commission.", "evidence_key": "21e7eb1b17", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "21e7eb1b17", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Holliday is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Troubadour.", "evidence_key": "b8e2ef6d44", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Ivy is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Mendoza Syndicate.", "evidence_key": "f4a34acdc8", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist currently lives in Jezebel's.", "evidence_key": "f215c3e7ae", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Johann Geist Jr. is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Lady Geist.", "evidence_key": "46faa197af", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist has a job at, is employed by or is an agent of Oathkeeper.", "evidence_key": "f69c905ec0", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Oathkeeper has a job at, is employed by or is an agent of Lady Geist.", "evidence_key": "f69c905ec0", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Oathkeeper is actively hostile to (fought, hunts, wants to destroy or tried to harm) Lady Geist.", "evidence_key": "f69c905ec0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist serves, worships or made a pact with Patron.", "evidence_key": "1f0938fc60", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maximilian Fairfax has a job at, is employed by or is an agent of McGinnis.", "evidence_key": "075ef58941", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis has a job at, is employed by or is an agent of Maximilian Fairfax.", "evidence_key": "075ef58941", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maximilian Fairfax is the mentor or teacher of McGinnis.", "evidence_key": "075ef58941", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maximilian Fairfax is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Pocket.", "evidence_key": "ddb27d781e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Pocket.", "evidence_key": "d101c48263", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill is or was romantically involved with Pocket.", "evidence_key": "d101c48263", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paradox is a member of Paradox Organization.", "evidence_key": "a20df224b0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Warden is actively hostile to (fought, hunts, wants to destroy or tried to harm) Patron.", "evidence_key": "e78e42bf0e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Yamato leads or founded Seventh Moon.", "evidence_key": "469da678e5", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shiv is a member of The Baxter Society.", "evidence_key": "b9988b85d7", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Viscous currently lives in The Deep.", "evidence_key": "7dac0bc66e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Blockhead Lenny is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Celeste.", "evidence_key": "b7a03fd20f", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Dynamo is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Marla.", "evidence_key": "f2b2a40391", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Dynamo is or was romantically involved with Marla.", "evidence_key": "f2b2a40391", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mirage has a job at, is employed by or is an agent of Nashala Dion.", "evidence_key": "05dfffe880", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico is a member of The Baxter Society.", "evidence_key": "cd56a33e6e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Infernus is actively hostile to (fought, hunts, wants to destroy or tried to harm) Mina.", "evidence_key": "dc0786d48c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mina is or was romantically involved with Pocket.", "evidence_key": "a9a215e4c1", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mina is actively hostile to (fought, hunts, wants to destroy or tried to harm) Pocket.", "evidence_key": "a9a215e4c1", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Pocket is actively hostile to (fought, hunts, wants to destroy or tried to harm) Mina.", "evidence_key": "a9a215e4c1", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shiv is actively hostile to (fought, hunts, wants to destroy or tried to harm) Silver.", "evidence_key": "b014a8d218", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Grey Talon is actively hostile to (fought, hunts, wants to destroy or tried to harm) Friends of Humanity.", "evidence_key": "b3a2001653", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Grey Talon is the mentor or teacher of Shiv.", "evidence_key": "b319615229", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Hidden King is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Patron.", "evidence_key": "6c359cf826", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lash is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Mendoza Syndicate.", "evidence_key": "dc4e0a2313", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis is actively hostile to (fought, hunts, wants to destroy or tried to harm) Pocket.", "evidence_key": "298a9e0904", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico is actively hostile to (fought, hunts, wants to destroy or tried to harm) Pocket.", "evidence_key": "0da0e20a20", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maximilian Fairfax leads or founded Fairfax Industries.", "evidence_key": "a7daae0acf", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Hank owns or is the heir of Jezebel's.", "evidence_key": "c27d005553", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Seven is actively hostile to (fought, hunts, wants to destroy or tried to harm) Kelvin.", "evidence_key": "034f72afb1", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper is or was romantically involved with Lash.", "evidence_key": "b48fdaf288", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Rabies Ronnie has a job at, is employed by or is an agent of Rat King.", "evidence_key": "88f70e6340", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper is a member of The Mendoza Syndicate.", "evidence_key": "dd764cff0d", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo has a job at, is employed by or is an agent of Blackmore Academy.", "evidence_key": "db87d8e179", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo currently lives in Blackmore Academy.", "evidence_key": "db87d8e179", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Billy is or was romantically involved with Vyper.", "evidence_key": "74961ab3a0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Graves currently lives in Blackmore Academy.", "evidence_key": "f8e1d1cea7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maximilian Fairfax is the mentor or teacher of Deadman Danny.", "evidence_key": "df06a56a19", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Deadman Danny is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Maximilian Fairfax.", "evidence_key": "df06a56a19", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Deadman Danny is a rival of McGinnis.", "evidence_key": "2fd6cbf537", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Silver is actively hostile to (fought, hunts, wants to destroy or tried to harm) Drifter.", "evidence_key": "d9dedb59f6", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Dynamo is a friend of Maximilian Fairfax.", "evidence_key": "5786f82422", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Johann Geist Jr. killed Patron.", "evidence_key": "c32c910b41", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Patron killed Johann Geist Jr..", "evidence_key": "c32c910b41", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill is a member of The Tunnel Rats.", "evidence_key": "632b20b06a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill has a job at, is employed by or is an agent of The Tunnel Rats.", "evidence_key": "632b20b06a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Solomon is the mentor or teacher of Chess Players.", "evidence_key": "2ebfcfd48e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Holliday has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "d57444e072", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission has a job at, is employed by or is an agent of Holliday.", "evidence_key": "d57444e072", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Wraith has a job at, is employed by or is an agent of The Mendoza Syndicate.", "evidence_key": "d7b765110d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Mendoza Syndicate has a job at, is employed by or is an agent of Wraith.", "evidence_key": "d7b765110d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Wraith is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Mendoza Syndicate.", "evidence_key": "d7b765110d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper is actively hostile to (fought, hunts, wants to destroy or tried to harm) Wraith.", "evidence_key": "4bf7a2d2ed", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo has a job at, is employed by or is an agent of Cursed Apple.", "evidence_key": "7c1e01e9ee", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Graves is a friend of Apollo.", "evidence_key": "f4fee8e263", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico is actively hostile to (fought, hunts, wants to destroy or tried to harm) Maximilian Fairfax.", "evidence_key": "65b9198e37", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox.", "evidence_key": "217a4c00f5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist took part in Maelstrom.", "evidence_key": "68cdf138fb", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist is the mentor or teacher of Mina.", "evidence_key": "313f322adf", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Wraith is actively hostile to (fought, hunts, wants to destroy or tried to harm) Yamato.", "evidence_key": "8e853e2098", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Yamato is actively hostile to (fought, hunts, wants to destroy or tried to harm) Wraith.", "evidence_key": "8e853e2098", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Ava is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Calico.", "evidence_key": "24ed6b51bb", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Baba is actively hostile to (fought, hunts, wants to destroy or tried to harm) Mildred.", "evidence_key": "c9abe75f0b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mildred is actively hostile to (fought, hunts, wants to destroy or tried to harm) Baba.", "evidence_key": "c9abe75f0b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Solomon is actively hostile to (fought, hunts, wants to destroy or tried to harm) Bebop.", "evidence_key": "487a4217a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mina currently lives in Blackmore Academy.", "evidence_key": "a3c9a3e11a", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper is actively hostile to (fought, hunts, wants to destroy or tried to harm) Curiosity Dealer.", "evidence_key": "651f3f340b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Deadman Danny is actively hostile to (fought, hunts, wants to destroy or tried to harm) Pocket.", "evidence_key": "c77d58d784", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mirage has a job at, is employed by or is an agent of Djinn.", "evidence_key": "9945c826a7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Djinn has a job at, is employed by or is an agent of Mirage.", "evidence_key": "9945c826a7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Drifter is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Baxter Society.", "evidence_key": "a9b65e0837", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Drifter is actively hostile to (fought, hunts, wants to destroy or tried to harm) Venator.", "evidence_key": "c573cd9eb5", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Graves is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Graves' Parents.", "evidence_key": "50b92aee72", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Grey Talon is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Grey Talon's family.", "evidence_key": "bfa15d5fb1", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vindicta took part in Maelstrom.", "evidence_key": "f57ffb29ef", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill has a job at, is employed by or is an agent of The Mendoza Syndicate.", "evidence_key": "e97387ec4b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Mendoza Syndicate has a job at, is employed by or is an agent of Mo & Krill.", "evidence_key": "e97387ec4b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Municipal Coven owns or is the heir of Soul Urn.", "evidence_key": "d4f0e286fa", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paige is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Paige's Parents.", "evidence_key": "353375061d", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paige is actively hostile to (fought, hunts, wants to destroy or tried to harm) Vyper.", "evidence_key": "4e8c42833f", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shelly Fisher created Solomon.", "evidence_key": "487a4217a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Solomon created Shelly Fisher.", "evidence_key": "487a4217a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Silver is actively hostile to (fought, hunts, wants to destroy or tried to harm) Vyper.", "evidence_key": "1103633cba", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Silver knows Abrams.", "evidence_key": "aef897367e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Astral Gates is located in Outer Planes.", "evidence_key": "b58383b294", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "ea3863a968", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Silver has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "854adc46ef", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico is actively hostile to (fought, hunts, wants to destroy or tried to harm) Occult Security and Investigation Commission.", "evidence_key": "3d0e721d49", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico is actively hostile to (fought, hunts, wants to destroy or tried to harm) Venator.", "evidence_key": "c66728ffe3", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Celeste is a rival of Wraith.", "evidence_key": "28849ee9ba", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Cursed Apple is located in United States of America.", "evidence_key": "3e55c7fd32", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Deadman Danny is actively hostile to (fought, hunts, wants to destroy or tried to harm) Rat King.", "evidence_key": "25b93f5e6e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Rat King is actively hostile to (fought, hunts, wants to destroy or tried to harm) Deadman Danny.", "evidence_key": "25b93f5e6e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Dynamo is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Pocket.", "evidence_key": "6ca950b04c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries has a job at, is employed by or is an agent of United States of America.", "evidence_key": "eda6d325ae", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill is actively hostile to (fought, hunts, wants to destroy or tried to harm) Friends of Humanity.", "evidence_key": "f1df36c0ac", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Graves is the mentor or teacher of Liches.", "evidence_key": "b212f4d1d8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Liches is the mentor or teacher of Graves.", "evidence_key": "b212f4d1d8", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Grey Talon took part in Maelstrom.", "evidence_key": "c47e477fd8", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze is actively hostile to (fought, hunts, wants to destroy or tried to harm) Seven.", "evidence_key": "1d6aaf4781", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Seven is actively hostile to (fought, hunts, wants to destroy or tried to harm) Haze.", "evidence_key": "1d6aaf4781", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Ivy is a friend of Paige.", "evidence_key": "6575c7bb0f", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mikhail was born in or comes from Ixia.", "evidence_key": "276e5aed39", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Ixia is located in Outer Planes.", "evidence_key": "5d38534a71", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Johann Geist Jr. is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Walter Geist.", "evidence_key": "dd23561b7c", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox.", "evidence_key": "9557bef3b6", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paradox is actively hostile to (fought, hunts, wants to destroy or tried to harm) Lady Geist.", "evidence_key": "9557bef3b6", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lash is actively hostile to (fought, hunts, wants to destroy or tried to harm) Wraith.", "evidence_key": "3b69e40d41", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Wraith is actively hostile to (fought, hunts, wants to destroy or tried to harm) Lash.", "evidence_key": "3b69e40d41", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis created The Binding of Oathkeeper.", "evidence_key": "819f0f7e6e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mina is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Mina's parents.", "evidence_key": "ead999cfbc", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paige is or was romantically involved with Mirage.", "evidence_key": "7cdfa455d7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper is actively hostile to (fought, hunts, wants to destroy or tried to harm) Mo & Krill.", "evidence_key": "39bad5a41f", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission is actively hostile to (fought, hunts, wants to destroy or tried to harm) Seven.", "evidence_key": "96cbd95e53", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paige is or was romantically involved with Victor.", "evidence_key": "1b7fbd8854", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paradox has a job at, is employed by or is an agent of Paradox Museum.", "evidence_key": "926967b36f", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shiv is actively hostile to (fought, hunts, wants to destroy or tried to harm) Venator.", "evidence_key": "166b8d4c20", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Victor created Victor's creator.", "evidence_key": "298d46de7b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Victor's creator created Victor.", "evidence_key": "298d46de7b", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Abrams is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox.", "evidence_key": "27a730853e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo has a job at, is employed by or is an agent of Fairfax Industries.", "evidence_key": "db382fccf7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries has a job at, is employed by or is an agent of Apollo.", "evidence_key": "db382fccf7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Astral Gates is located in Ixia.", "evidence_key": "35a158236d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin took part in Astral Gates.", "evidence_key": "a7c047fd09", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Astral Gates is located in United States of America.", "evidence_key": "0d37b0e0b2", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Baba took part in Maelstrom.", "evidence_key": "1e644ca413", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "1b134ca8fb", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "6700948d63", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "f8732de1dd", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico is actively hostile to (fought, hunts, wants to destroy or tried to harm) Haze.", "evidence_key": "be57ef5330", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico is actively hostile to (fought, hunts, wants to destroy or tried to harm) Patron.", "evidence_key": "6cd74dd5fa", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Celeste is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox Organization.", "evidence_key": "5d1544c9c1", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Nurse Harrow is the mentor or teacher of Curiosity Dealer.", "evidence_key": "b595789200", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Curiosity Dealer is the mentor or teacher of Nurse Harrow.", "evidence_key": "b595789200", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Violet currently lives in Cursed Apple.", "evidence_key": "17af70c0bc", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Drifter is actively hostile to (fought, hunts, wants to destroy or tried to harm) Viscount Simon Pardoner.", "evidence_key": "adc59fb690", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Dynamo is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Mo & Krill.", "evidence_key": "85ecf59fec", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Dynamo has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "5f87fb0e4e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission has a job at, is employed by or is an agent of Dynamo.", "evidence_key": "5f87fb0e4e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries has a job at, is employed by or is an agent of Haze.", "evidence_key": "033042a445", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze has a job at, is employed by or is an agent of Fairfax Industries.", "evidence_key": "033042a445", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries has a job at, is employed by or is an agent of Ixia.", "evidence_key": "f8a96d8724", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze took part in Maelstrom.", "evidence_key": "51175f6a52", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Holliday knows Mo & Krill.", "evidence_key": "0a808d88c1", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Infernus has a job at, is employed by or is an agent of The Mendoza Syndicate.", "evidence_key": "6f79428de9", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Mendoza Syndicate has a job at, is employed by or is an agent of Infernus.", "evidence_key": "6f79428de9", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Infernus has a job at, is employed by or is an agent of Vyper.", "evidence_key": "ebb3208532", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper has a job at, is employed by or is an agent of Infernus.", "evidence_key": "ebb3208532", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Ivy is actively hostile to (fought, hunts, wants to destroy or tried to harm) Mo & Krill.", "evidence_key": "c5e26e7fa7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill has a job at, is employed by or is an agent of Ixia.", "evidence_key": "e169e7b756", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin has a job at, is employed by or is an agent of Jezebel's.", "evidence_key": "eb985bd0f5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Silver has a job at, is employed by or is an agent of Jezebel's.", "evidence_key": "708e9e3b69", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Johann Geist is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Lady Geist.", "evidence_key": "10f29470c7", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Johann Geist is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox Organization.", "evidence_key": "71fa398a35", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Johann Geist Jr. is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Shelly Fisher.", "evidence_key": "8bab538c7d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Johann Geist Jr. has a job at, is employed by or is an agent of Shelly Fisher.", "evidence_key": "8bab538c7d", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin has a job at, is employed by or is an agent of Lady Geist.", "evidence_key": "82416d3814", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist has a job at, is employed by or is an agent of Kelvin.", "evidence_key": "82416d3814", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin is actively hostile to (fought, hunts, wants to destroy or tried to harm) Lady Geist.", "evidence_key": "82416d3814", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "cc766f6049", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission has a job at, is employed by or is an agent of Kelvin.", "evidence_key": "cc766f6049", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin is the mentor or teacher of Paige.", "evidence_key": "0d6c28c2ec", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paige is the mentor or teacher of Kelvin.", "evidence_key": "0d6c28c2ec", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin is a friend of Paige.", "evidence_key": "0d6c28c2ec", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "9374151158", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission has a job at, is employed by or is an agent of Lady Geist.", "evidence_key": "9374151158", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox Organization.", "evidence_key": "268cc4d68e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Walter Geist.", "evidence_key": "7ffabcea2c", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Loch Ness Monster was born in or comes from The Deep.", "evidence_key": "c08ae0d7af", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Seven has a job at, is employed by or is an agent of Lost Whisper.", "evidence_key": "21c7634916", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Violet took part in Maelstrom.", "evidence_key": "33427130ff", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Warden took part in Maelstrom.", "evidence_key": "9cfabbfafe", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis created Oathkeeper.", "evidence_key": "d65d55e445", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Oathkeeper created McGinnis.", "evidence_key": "d65d55e445", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Molly Molenzo is actively hostile to (fought, hunts, wants to destroy or tried to harm) Vyper.", "evidence_key": "26c6e6fa78", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission has a job at, is employed by or is an agent of United States of America.", "evidence_key": "e68e4f908c", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Doorman currently lives in Outer Planes.", "evidence_key": "1efd68c79a", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paradox is actively hostile to (fought, hunts, wants to destroy or tried to harm) Seven.", "evidence_key": "0e9b69b647", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Seven is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox.", "evidence_key": "0e9b69b647", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Patron is actively hostile to (fought, hunts, wants to destroy or tried to harm) Venator.", "evidence_key": "45acf89b77", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Viscous serves, worships or made a pact with Patron.", "evidence_key": "f810d3efb0", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Patron serves, worships or made a pact with Viscous.", "evidence_key": "f810d3efb0", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Solomon is the mentor or teacher of Rat King.", "evidence_key": "c783ccee19", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper has a job at, is employed by or is an agent of Seventh Moon.", "evidence_key": "b6d0f692ae", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Seventh Moon has a job at, is employed by or is an agent of Vyper.", "evidence_key": "b6d0f692ae", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Yamato (The Brother) leads or founded Seventh Moon.", "evidence_key": "7c9f63de23", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Seventh Moon leads or founded Yamato (The Brother).", "evidence_key": "7c9f63de23", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Sinclair serves, worships or made a pact with Spirits.", "evidence_key": "741933a6ce", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Spirits serves, worships or made a pact with Sinclair.", "evidence_key": "741933a6ce", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Adversary is actively hostile to (fought, hunts, wants to destroy or tried to harm) Viscous.", "evidence_key": "981b6859aa", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Baxter Society has a job at, is employed by or is an agent of The Doorman.", "evidence_key": "076095a9f5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Doorman has a job at, is employed by or is an agent of The Baxter Society.", "evidence_key": "076095a9f5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Violet is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Violet's Family.", "evidence_key": "c1d9d56250", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Yamato (The Brother) is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Yamato.", "evidence_key": "36c3c9d64d", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Abrams is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Apollo.", "evidence_key": "cd62321171", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Abrams is a friend of Holliday.", "evidence_key": "5ed109c8d4", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Abrams took part in Maelstrom.", "evidence_key": "4b00c939aa", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Abrams is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Lich.", "evidence_key": "1b2d98e698", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Agent Marlowe knows Haze.", "evidence_key": "fd657675eb", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Agent Marlowe is a member of Occult Security and Investigation Commission.", "evidence_key": "d9a153d40d", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Allie Kinkaid has a job at, is employed by or is an agent of The New York Oracle.", "evidence_key": "a13597b207", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The New York Oracle has a job at, is employed by or is an agent of Allie Kinkaid.", "evidence_key": "a13597b207", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo knows Grey Talon.", "evidence_key": "b4220d6fe5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Infernus.", "evidence_key": "cd62321171", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo took part in Maelstrom.", "evidence_key": "2b134b12c5", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Apollo knows Maximilian Fairfax.", "evidence_key": "f7a33b0795", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Bebop created Baba.", "evidence_key": "902d93a7a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Baba created Bebop.", "evidence_key": "902d93a7a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Ivy has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "e270cdffdb", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Nashala Dion has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "bb00a47a41", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Pocket currently lives in Baroness Hotel.", "evidence_key": "fd0ab8344b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The New York Oracle is located in Baroness Hotel.", "evidence_key": "1cd9f2b32b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Victor has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "241184d230", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Wraith has a job at, is employed by or is an agent of Baroness Hotel.", "evidence_key": "e270cdffdb", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Bebop took part in Maelstrom.", "evidence_key": "0d1ff8e526", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Bebop serves, worships or made a pact with Patron.", "evidence_key": "7e7737e7ca", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Patron serves, worships or made a pact with Bebop.", "evidence_key": "7e7737e7ca", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Billy is actively hostile to (fought, hunts, wants to destroy or tried to harm) Friends of Humanity.", "evidence_key": "b85daeece5", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Billy has a job at, is employed by or is an agent of Ixia.", "evidence_key": "b85daeece5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Billy is actively hostile to (fought, hunts, wants to destroy or tried to harm) Lady Geist.", "evidence_key": "dc5e06c2f6", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Billy has a job at, is employed by or is an agent of Municipal Coven.", "evidence_key": "2a087b392f", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Billy is a friend of Rat King.", "evidence_key": "da14c5d73f", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Father Julian has a job at, is employed by or is an agent of Black Château.", "evidence_key": "095ab59a47", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Blockhead Lenny is actively hostile to (fought, hunts, wants to destroy or tried to harm) Lash.", "evidence_key": "5f15527a01", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Bryce is actively hostile to (fought, hunts, wants to destroy or tried to harm) Venator.", "evidence_key": "5bd1e08984", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico has a job at, is employed by or is an agent of Fairfax Industries.", "evidence_key": "b55f8a2580", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries has a job at, is employed by or is an agent of Calico.", "evidence_key": "b55f8a2580", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Calico is actively hostile to (fought, hunts, wants to destroy or tried to harm) Seigfried.", "evidence_key": "5180422fcd", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Captain Murphy has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "de114300cc", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission has a job at, is employed by or is an agent of Captain Murphy.", "evidence_key": "de114300cc", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Captain Murphy is actively hostile to (fought, hunts, wants to destroy or tried to harm) Warden.", "evidence_key": "f555abb62c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Captain Murphy knows Wraith.", "evidence_key": "9f8bf0be7b", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Captain Murphy is actively hostile to (fought, hunts, wants to destroy or tried to harm) Yamato.", "evidence_key": "f555abb62c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Celeste knows Haze.", "evidence_key": "09224a070b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Celeste knows Violet.", "evidence_key": "f59ee6a871", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Cinnamon is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paige.", "evidence_key": "8cbcb94bcc", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Curiosity Dealer has a job at, is employed by or is an agent of Ivy.", "evidence_key": "55d82cb830", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Ivy has a job at, is employed by or is an agent of Curiosity Dealer.", "evidence_key": "55d82cb830", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Curiosity Dealer is actively hostile to (fought, hunts, wants to destroy or tried to harm) Nathan Vice.", "evidence_key": "94e1cbff4b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Curiosity Dealer is actively hostile to (fought, hunts, wants to destroy or tried to harm) Solomon.", "evidence_key": "2dfb304c7f", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Drifter has a job at, is employed by or is an agent of Cursed Apple.", "evidence_key": "e5c5a552f8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Graves currently lives in Cursed Apple.", "evidence_key": "1020880905", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Rats currently lives in Cursed Apple.", "evidence_key": "20996fd250", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Deadman Danny took part in Maelstrom.", "evidence_key": "6b5900d976", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Deadman Danny is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Baxter Society.", "evidence_key": "b86382b1a4", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Drifter took part in Maelstrom.", "evidence_key": "daed7830d0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Drifter is actively hostile to (fought, hunts, wants to destroy or tried to harm) Occult Security and Investigation Commission.", "evidence_key": "06e0539f9d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vindicta is actively hostile to (fought, hunts, wants to destroy or tried to harm) Drifter.", "evidence_key": "bbb2ab4616", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Drifter knows Violet.", "evidence_key": "592aa73f12", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Drifter knows Vyper.", "evidence_key": "c35bf31cae", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Grey Talon is actively hostile to (fought, hunts, wants to destroy or tried to harm) Dynamo.", "evidence_key": "8ce73cebb3", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Dynamo has a job at, is employed by or is an agent of Paradox Museum.", "evidence_key": "027f11d706", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Dynamo is the mentor or teacher of Seven.", "evidence_key": "63fe251952", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Seven is the mentor or teacher of Dynamo.", "evidence_key": "63fe251952", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Dynamo is an ally of The Baxter Society.", "evidence_key": "fdb00bd120", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lady Geist has a job at, is employed by or is an agent of Fairfax Industries.", "evidence_key": "6a7f21f74d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries has a job at, is employed by or is an agent of Lady Geist.", "evidence_key": "6a7f21f74d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mina knows Fairfax Industries.", "evidence_key": "c38c1b66b4", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries is actively hostile to (fought, hunts, wants to destroy or tried to harm) Rat King.", "evidence_key": "a6f302e431", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shelly Fisher has a job at, is employed by or is an agent of Fairfax Industries.", "evidence_key": "89ddaf16a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries has a job at, is employed by or is an agent of Shelly Fisher.", "evidence_key": "89ddaf16a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Arroyos.", "evidence_key": "c4ceea7e6d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Fairfax Industries is actively hostile to (fought, hunts, wants to destroy or tried to harm) Venator.", "evidence_key": "63457e54f5", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Warden is actively hostile to (fought, hunts, wants to destroy or tried to harm) Fairfax Industries.", "evidence_key": "93f995c8cb", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Familiars has a job at, is employed by or is an agent of Vindicta.", "evidence_key": "46ce536b1a", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vindicta has a job at, is employed by or is an agent of Familiars.", "evidence_key": "46ce536b1a", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Violet is actively hostile to (fought, hunts, wants to destroy or tried to harm) Friends of Humanity.", "evidence_key": "40038f47f1", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Graves knows Paige.", "evidence_key": "44c5a3737a", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Graves has a job at, is employed by or is an agent of Patron.", "evidence_key": "8aa094e0dd", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Patron has a job at, is employed by or is an agent of Graves.", "evidence_key": "8aa094e0dd", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Graves knows Seven.", "evidence_key": "c9e4f1bbd8", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Grey Talon is actively hostile to (fought, hunts, wants to destroy or tried to harm) Ivy.", "evidence_key": "8ce73cebb3", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Grey Talon knows Mo & Krill.", "evidence_key": "4222f48555", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Grey Talon has a job at, is employed by or is an agent of Patron.", "evidence_key": "fc421cf73b", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze knows Macomb.", "evidence_key": "036c5c06c1", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze knows Mo & Krill.", "evidence_key": "4222f48555", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze serves, worships or made a pact with Patron.", "evidence_key": "07283da57a", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Patron serves, worships or made a pact with Haze.", "evidence_key": "07283da57a", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze knows The Adversary.", "evidence_key": "68fd53783d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Haze is actively hostile to (fought, hunts, wants to destroy or tried to harm) Viscount Simon Pardoner.", "evidence_key": "64eba9151c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Holliday is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Holliday's sister.", "evidence_key": "834d65111d", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Infernus knows The Troubadour.", "evidence_key": "48c67c3ebe", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Infernus is actively hostile to (fought, hunts, wants to destroy or tried to harm) Venator.", "evidence_key": "20161ece39", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Ivy took part in Maelstrom.", "evidence_key": "b3a7cf3564", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Ivy has a job at, is employed by or is an agent of United States of America.", "evidence_key": "dfdee3938c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill has a job at, is employed by or is an agent of Jezebel's.", "evidence_key": "1a7ef583a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shiv has a job at, is employed by or is an agent of Jezebel's.", "evidence_key": "d48a132225", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Johann Geist is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Johann Geist Jr..", "evidence_key": "08392351a0", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Johann Geist took part in Maelstrom.", "evidence_key": "bb9edb1998", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelsey Evans created Pocket.", "evidence_key": "af837ec3ed", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Pocket created Kelsey Evans.", "evidence_key": "af837ec3ed", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin is a rival of Lash.", "evidence_key": "70173acb7b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin took part in Maelstrom.", "evidence_key": "cdc0deb95f", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maximilian Fairfax has a job at, is employed by or is an agent of Kelvin.", "evidence_key": "3a8fbd5917", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin has a job at, is employed by or is an agent of Maximilian Fairfax.", "evidence_key": "3a8fbd5917", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin serves, worships or made a pact with Patron.", "evidence_key": "61f2550425", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Patron serves, worships or made a pact with Kelvin.", "evidence_key": "61f2550425", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Kelvin has a job at, is employed by or is an agent of The Baxter Society.", "evidence_key": "576cc71284", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Baxter Society has a job at, is employed by or is an agent of Kelvin.", "evidence_key": "576cc71284", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lash is actively hostile to (fought, hunts, wants to destroy or tried to harm) Shelly Fisher.", "evidence_key": "0ef066ed17", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lash is actively hostile to (fought, hunts, wants to destroy or tried to harm) The New York Oracle.", "evidence_key": "2e87f57f09", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lycanthropes is actively hostile to (fought, hunts, wants to destroy or tried to harm) Nurse Harrow.", "evidence_key": "16b7782feb", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Lycanthropes is actively hostile to (fought, hunts, wants to destroy or tried to harm) The New York Oracle.", "evidence_key": "ce6fc00adf", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Madame Lapri has a job at, is employed by or is an agent of The New York Oracle.", "evidence_key": "de70b2ccfc", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The New York Oracle has a job at, is employed by or is an agent of Madame Lapri.", "evidence_key": "de70b2ccfc", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis took part in Maelstrom.", "evidence_key": "cdacb647f8", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill took part in Maelstrom.", "evidence_key": "43f8173689", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maelstrom created Mole men.", "evidence_key": "95a6eb9b1f", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mole men created Maelstrom.", "evidence_key": "95a6eb9b1f", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maelstrom created Rats.", "evidence_key": "20996fd250", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Rats created Maelstrom.", "evidence_key": "20996fd250", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shelly Fisher took part in Maelstrom.", "evidence_key": "09e7855f45", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shiv took part in Maelstrom.", "evidence_key": "7402ab788c", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Silver took part in Maelstrom.", "evidence_key": "fc23c65c5e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maelstrom created Spirits.", "evidence_key": "171961674c", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Victor took part in Maelstrom.", "evidence_key": "d9645d6272", "answer": "unclear"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Marla is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Mo & Krill.", "evidence_key": "be9ce95e29", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maximilian Fairfax is a friend of Mo & Krill.", "evidence_key": "2a43a62ac7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maximilian Fairfax is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox Organization.", "evidence_key": "6835e42198", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Maximilian Fairfax has a job at, is employed by or is an agent of United States of America.", "evidence_key": "bd21dbccb4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox.", "evidence_key": "71d16eebe7", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis has a job at, is employed by or is an agent of Shelly Fisher.", "evidence_key": "89ddaf16a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Shelly Fisher has a job at, is employed by or is an agent of McGinnis.", "evidence_key": "89ddaf16a4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis has a job at, is employed by or is an agent of United States of America.", "evidence_key": "7f14bd7835", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "McGinnis knows Violet.", "evidence_key": "e22151ceb8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Michael Assan knows The New York Oracle.", "evidence_key": "a3a59bc5c9", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mina is actively hostile to (fought, hunts, wants to destroy or tried to harm) Viscount Simon Pardoner.", "evidence_key": "64eba9151c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mirage is actively hostile to (fought, hunts, wants to destroy or tried to harm) Paradox Organization.", "evidence_key": "8d8f970c10", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill knows The Doorman.", "evidence_key": "857a783990", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Mo & Krill is actively hostile to (fought, hunts, wants to destroy or tried to harm) Yamato.", "evidence_key": "017c69f15d", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Molly Molenzo is actively hostile to (fought, hunts, wants to destroy or tried to harm) Wraith.", "evidence_key": "1776d45d94", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paradox is actively hostile to (fought, hunts, wants to destroy or tried to harm) Nashala Dion.", "evidence_key": "3519a3e371", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Walter Geist created Oathkeeper.", "evidence_key": "e149a1c286", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission has a job at, is employed by or is an agent of Seventh Moon.", "evidence_key": "fcb713d972", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Seventh Moon has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "fcb713d972", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Viscount Simon Pardoner has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "64eba9151c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission has a job at, is employed by or is an agent of Viscount Simon Pardoner.", "evidence_key": "64eba9151c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Viscous has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "b7f88ad8d8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission has a job at, is employed by or is an agent of Viscous.", "evidence_key": "b7f88ad8d8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper has a job at, is employed by or is an agent of Occult Security and Investigation Commission.", "evidence_key": "7d923c642e", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Occult Security and Investigation Commission is actively hostile to (fought, hunts, wants to destroy or tried to harm) Yamato.", "evidence_key": "d34c67ed97", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paige is actively hostile to (fought, hunts, wants to destroy or tried to harm) Venator.", "evidence_key": "5bd1e08984", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper has a job at, is employed by or is an agent of Paradox Museum.", "evidence_key": "23e3ed946e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paradox Organization is actively hostile to (fought, hunts, wants to destroy or tried to harm) Seven.", "evidence_key": "6835e42198", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vyper has a job at, is employed by or is an agent of Paradox Organization.", "evidence_key": "7d923c642e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Paradox Organization has a job at, is employed by or is an agent of Vyper.", "evidence_key": "7d923c642e", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Rem is a blood relative, spouse or adoptive relative of (not a doctor, pet, familiar, colleague or type) Patron.", "evidence_key": "c785cc0f00", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Yamato has a job at, is employed by or is an agent of Patron.", "evidence_key": "31d6be6fd4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Patron has a job at, is employed by or is an agent of Yamato.", "evidence_key": "31d6be6fd4", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Pocket is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Doorman.", "evidence_key": "fd0ab8344b", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Pocket knows Yamato.", "evidence_key": "9f7d8c54ad", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Solomon is the mentor or teacher of Rem.", "evidence_key": "31e31e7082", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Seventh Moon has a job at, is employed by or is an agent of United States of America.", "evidence_key": "2d6fef22c8", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Silver is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Doorman.", "evidence_key": "e67192829c", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Silver is actively hostile to (fought, hunts, wants to destroy or tried to harm) The Troubadour.", "evidence_key": "8a0abf62e3", "answer": "yes"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The Mendoza Syndicate is a rival of The Tunnel Rats.", "evidence_key": "03cb0c1106", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "The New York Oracle has a job at, is employed by or is an agent of United States of America.", "evidence_key": "931e0c3d2f", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Vampires is actively hostile to (fought, hunts, wants to destroy or tried to harm) Venator.", "evidence_key": "335cfc148a", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Victor knows Violet.", "evidence_key": "f59ee6a871", "answer": "no"}
+{"model": "qwen3.5:9b", "prompt": "0688690f", "statement": "Warden knows Yamato.", "evidence_key": "84d1c53be0", "answer": "unclear"}

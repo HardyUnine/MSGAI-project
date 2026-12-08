@@ -1,0 +1,109 @@
+snapshot: data/apex_snapshot_20261208/pages.jsonl
+cutoff: -   held-out heroes (0): -
+nodes: 255  {'npc': 115, 'organization': 38, 'document': 35, 'hero': 30, 'place': 22, 'creature': 10, 'event': 5}
+edges: 1824  {'mentions': 1822, 'appears_in': 2}   by source: {'link+name_match': 517, 'name_match+link': 139, 'link': 838, 'name_match': 330}
+chunks: 835   sentences: 5137   speculative: 177 (3%)
+sentences dropped because they mention held-out heroes: 0
+names masked for the split: -
+typing candidates: 4198
+
+Page types guessed from the first sentence (check, then add to PAGE_TYPES):
+  A Father's Letter: document
+  Armageddon: document
+  Ashes to Ash: document
+  Bonsai Plaza: place
+  Boreas: place
+  Brighter Horizons: document
+  Broken Moon: place
+  Climatizer: place
+  Eclipse Launch Trailer: document
+  Encore (Stories from the Outlands): document
+  Family Business: document
+  Family Portrait: document
+  Family Secrets: document
+  Fight Night: event
+  Flyer: creature
+  Forever Family: document
+  Friends Like These: document
+  Gaea: place
+  Good as Gold: document
+  Gridiron: place
+  Hero: document
+  Kill Code Part 1: document
+  Kill Code Part 3: document
+  Kill Code Part 4: document
+  Kings Canyon: place
+  Last Hope: document
+  Lava Siphon: place
+  Legacy of a Thief: document
+  Metamorphosis: document
+  Neon Network: event
+  Olympus: place
+  Overtime: document
+  Pathfinder's Quest: document
+  Promise: document
+  Psamathe: place
+  Págos: place
+  Reflections of the Moon: document
+  Resurrection Launch Trailer: document
+  Salvo: place
+  Ship Fall: place
+  Solace: place
+  Storm Point: place
+  Survive: document
+  Talos: place
+  The Broken Ghost: document
+  The Endorsement: document
+  The First Ship: document
+  The Legacy Antigen: document
+  The Perfect Son: document
+  The Williams Sendoff: document
+  Thunderdome (POI): place
+  Trouble in Paradise: document
+  Trouble on the Horizon: document
+  Typhon: place
+  Up Close and Personal: document
+  Weekend Warriors: document
+  World's Edge: place
+
+Most frequent unresolved link targets (not lore entities, or missing aliases):
+  Legend: 59
+  Battle Royale: 36
+  Apex Legends: 31
+  Stories from the Outlands: 19
+  Shadowfall: 17
+  quest: 13
+  Arenas: 8
+  branthium: 7
+  Drop-Off: 7
+  Nemesis Burst AR: 5
+  map: 5
+  Legends: 5
+  Trident: 5
+  Cleo: 4
+  Angelia: 4
+  Control: 4
+  Firing Range: 4
+  Charge Rifle: 3
+  Peacekeeper: 3
+  P2020: 3
+  Outlands Civil War: 3
+  Harvester: 3
+  Planets and systems#Leviathan: 3
+  Syndicate Space: 3
+  30-30 Repeater: 3
+  Mastiff Shotgun: 3
+  Prowler (creature): 3
+  Frontier Corps: 3
+  Heirloom: 3
+  Singh Labs: 3
+  Mozambique: 2
+  Prowler Burst PDW: 2
+  Non-player characters#Felicia & Ronald Williams: 2
+  M600 Spitfire: 2
+  HAVOC: 2
+  G7 Scout: 2
+  Encore: 2
+  Alternator SMG: 2
+  R-301 Carbine: 2
+  RE-45 Auto: 2

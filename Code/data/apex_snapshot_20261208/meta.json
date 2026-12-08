@@ -1,0 +1,19 @@
+{
+  "wiki": "apex",
+  "source": "https://apexlegends.wiki.gg",
+  "api": "https://apexlegends.wiki.gg/api.php",
+  "snapshot_utc": "2026-12-08T09:23:22+00:00",
+  "generator": "MediaWiki 1.43.6",
+  "root_categories": [
+    "Legend lore",
+    "Characters"
+  ],
+  "categories_crawled": [
+    "Characters",
+    "Legend lore"
+  ],
+  "n_lore_pages": 73,
+  "n_linked_pages": 109,
+  "n_base_pages": 30,
+  "licence": "Text: CC BY-SA, Apex Legends Wiki (wiki.gg) contributors. Apex Legends is a trademark of Electronic Arts."
+}

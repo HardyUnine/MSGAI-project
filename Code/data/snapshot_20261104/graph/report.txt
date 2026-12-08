@@ -1,0 +1,55 @@
+snapshot: data/snapshot_20261104/pages.jsonl
+cutoff: -   held-out heroes (0): -
+nodes: 149  {'npc': 55, 'hero': 44, 'creature': 15, 'place': 12, 'organization': 11, 'document': 6, 'god': 3, 'phenomenon': 1, 'event': 1, 'object': 1}
+edges: 2165  {'mentions': 1896, 'relationship': 206, 'appears_in': 63}   by source: {'name_match': 228, 'link': 1306, 'link+name_match': 335, 'name_match+link': 90, 'relationship_heading': 206}
+chunks: 765   sentences: 5220   speculative: 491 (9%)
+sentences dropped because they mention held-out heroes: 0
+names masked for the split: -
+typing candidates: 2554
+
+Page types guessed from the first sentence (check, then add to PAGE_TYPES):
+  Seventh Moon: organization
+  The Arroyos: organization
+  The Tunnel Rats: organization
+
+Most frequent unresolved link targets (not lore entities, or missing aliases):
+  Neon Prime: 11
+  Deadlock: 9
+  Cadence: 7
+  Old Gods, New Blood: 6
+  heroes: 5
+  Console commands: 5
+  Hideout: 5
+  Seasonal events: 5
+  John Hathorne: 5
+  Visual Novels: 5
+  Minor characters: 5
+  Walker: 3
+  Halloween Event (2026): 3
+  items: 3
+  Haunt: 3
+  Ivy's visual novel/Transcription: 3
+  City Never Sleeps: 2
+  Kali: 2
+  Carlos Arroyo: 2
+  Update:February 25, 2025: 2
+  Kaori (developer): 2
+  Trapper: 2
+  Hero Labs: 2
+  wikt:Stacy#Noun: 2
+  Raven: 2
+  Lane Guardian: 2
+  Yoshi: 2
+  wikt:arch-#English: 1
+  wikt:babushka: 1
+  Basic Magazine: 1
+  Healing Nova: 1
+  Improved Cooldown: 1
+  Melee Lifesteal: 1
+  Metal Skin: 1
+  Mystic Reach: 1
+  Rescue Beam: 1
+  Tesla Bullets: 1
+  Hunter's Aura: 1
+  Slowing Hex: 1
+  Items#Spirit Items: 1

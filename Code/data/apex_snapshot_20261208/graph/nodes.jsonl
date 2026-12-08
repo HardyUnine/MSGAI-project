@@ -1,0 +1,255 @@
+{"id": "Bin Spiders", "type": "creature", "aliases": [], "sources": ["Creatures#Bin Spiders"]}
+{"id": "Carthage Spider", "type": "creature", "aliases": ["Carthage Spiders", "Carthage spider", "Carthage spiders", "Spider"], "sources": ["Carthage Spider"], "page_type_guessed": false}
+{"id": "Flyer", "type": "creature", "aliases": ["Flyers"], "sources": ["Flyer"], "page_type_guessed": true}
+{"id": "Goliath", "type": "creature", "aliases": [], "sources": ["Creatures#Goliath"]}
+{"id": "Leviathans", "type": "creature", "aliases": [], "sources": ["Creatures#Leviathans"]}
+{"id": "Prowlers", "type": "creature", "aliases": [], "sources": ["Creatures#Prowlers"]}
+{"id": "Simulacrum", "type": "creature", "aliases": [], "sources": ["Simulacrum"], "page_type_guessed": false}
+{"id": "Spectre", "type": "creature", "aliases": [], "sources": ["Spectre"], "page_type_guessed": false}
+{"id": "Unknown 045", "type": "creature", "aliases": [], "sources": ["Creatures#Unknown 045"]}
+{"id": "Óséður", "type": "creature", "aliases": [], "sources": ["Creatures#Óséður"]}
+{"id": "A Father's Letter", "type": "document", "aliases": [], "sources": ["A Father's Letter"], "page_type_guessed": true}
+{"id": "Armageddon", "type": "document", "aliases": [], "sources": ["Armageddon"], "page_type_guessed": true}
+{"id": "Ashes to Ash", "type": "document", "aliases": [], "sources": ["Ashes to Ash"], "page_type_guessed": true}
+{"id": "Brighter Horizons", "type": "document", "aliases": [], "sources": ["Brighter Horizons"], "page_type_guessed": true}
+{"id": "Eclipse Launch Trailer", "type": "document", "aliases": [], "sources": ["Eclipse Launch Trailer"], "page_type_guessed": true}
+{"id": "Encore (Stories from the Outlands)", "type": "document", "aliases": [], "sources": ["Encore (Stories from the Outlands)"], "page_type_guessed": true}
+{"id": "Family Business", "type": "document", "aliases": [], "sources": ["Family Business"], "page_type_guessed": true}
+{"id": "Family Portrait", "type": "document", "aliases": [], "sources": ["Family Portrait"], "page_type_guessed": true}
+{"id": "Family Secrets", "type": "document", "aliases": [], "sources": ["Family Secrets"], "page_type_guessed": true}
+{"id": "Forever Family", "type": "document", "aliases": [], "sources": ["Forever Family"], "page_type_guessed": true}
+{"id": "Friends Like These", "type": "document", "aliases": [], "sources": ["Friends Like These"], "page_type_guessed": true}
+{"id": "Good as Gold", "type": "document", "aliases": [], "sources": ["Good as Gold"], "page_type_guessed": true}
+{"id": "Hero", "type": "document", "aliases": ["Hero (Stories of the Outlands)"], "sources": ["Hero"], "page_type_guessed": true}
+{"id": "Kill Code Part 1", "type": "document", "aliases": [], "sources": ["Kill Code Part 1"], "page_type_guessed": true}
+{"id": "Kill Code Part 3", "type": "document", "aliases": [], "sources": ["Kill Code Part 3"], "page_type_guessed": true}
+{"id": "Kill Code Part 4", "type": "document", "aliases": [], "sources": ["Kill Code Part 4"], "page_type_guessed": true}
+{"id": "Last Hope", "type": "document", "aliases": [], "sources": ["Last Hope"], "page_type_guessed": true}
+{"id": "Legacy of a Thief", "type": "document", "aliases": [], "sources": ["Legacy of a Thief"], "page_type_guessed": true}
+{"id": "Metamorphosis", "type": "document", "aliases": [], "sources": ["Metamorphosis"], "page_type_guessed": true}
+{"id": "Overtime", "type": "document", "aliases": [], "sources": ["Overtime"], "page_type_guessed": true}
+{"id": "Pathfinder's Quest", "type": "document", "aliases": [], "sources": ["Pathfinder's Quest"], "page_type_guessed": true}
+{"id": "Promise", "type": "document", "aliases": [], "sources": ["Promise"], "page_type_guessed": true}
+{"id": "Reflections of the Moon", "type": "document", "aliases": [], "sources": ["Reflections of the Moon"], "page_type_guessed": true}
+{"id": "Resurrection Launch Trailer", "type": "document", "aliases": ["Kill Code Part 2"], "sources": ["Resurrection Launch Trailer"], "page_type_guessed": true}
+{"id": "Survive", "type": "document", "aliases": [], "sources": ["Survive"], "page_type_guessed": true}
+{"id": "The Broken Ghost", "type": "document", "aliases": ["Broken Ghost"], "sources": ["The Broken Ghost"], "page_type_guessed": true}
+{"id": "The Endorsement", "type": "document", "aliases": [], "sources": ["The Endorsement"], "page_type_guessed": true}
+{"id": "The First Ship", "type": "document", "aliases": [], "sources": ["The First Ship"], "page_type_guessed": true}
+{"id": "The Legacy Antigen", "type": "document", "aliases": ["Legacy Antigen"], "sources": ["The Legacy Antigen"], "page_type_guessed": true}
+{"id": "The Perfect Son", "type": "document", "aliases": [], "sources": ["The Perfect Son"], "page_type_guessed": true}
+{"id": "The Williams Sendoff", "type": "document", "aliases": [], "sources": ["The Williams Sendoff"], "page_type_guessed": true}
+{"id": "Trouble in Paradise", "type": "document", "aliases": [], "sources": ["Trouble in Paradise"], "page_type_guessed": true}
+{"id": "Trouble on the Horizon", "type": "document", "aliases": [], "sources": ["Trouble on the Horizon"], "page_type_guessed": true}
+{"id": "Up Close and Personal", "type": "document", "aliases": [], "sources": ["Up Close and Personal"], "page_type_guessed": true}
+{"id": "Weekend Warriors", "type": "document", "aliases": [], "sources": ["Weekend Warriors"], "page_type_guessed": true}
+{"id": "Apex Games", "type": "event", "aliases": [], "sources": ["profile"]}
+{"id": "Fight Night", "type": "event", "aliases": [], "sources": ["Fight Night"], "page_type_guessed": true}
+{"id": "Frontier War", "type": "event", "aliases": [], "sources": ["Frontier War"], "page_type_guessed": false}
+{"id": "Neon Network", "type": "event", "aliases": [], "sources": ["Neon Network"], "page_type_guessed": true}
+{"id": "Phase Runner accident", "type": "event", "aliases": ["Phase Runner Accident"], "sources": ["Phase Runner accident"], "page_type_guessed": false}
+{"id": "Alter", "type": "hero", "aliases": ["YingLing Lui"], "sources": ["Alter (character)"], "pronouns": "She/her", "abilities": ["Gift From The Rift", "Void Nexus", "Void Passage"], "is_construction": false}
+{"id": "Ash", "type": "hero", "aliases": ["Ashleigh Reid", "Dr. Ashleigh Reid", "Dr. Reid", "Leigh"], "sources": ["Ash (character)"], "pronouns": "She/her", "abilities": ["Arc Snare", "Phase Breach", "Predator's Pursuit"], "is_construction": false}
+{"id": "Axle", "type": "hero", "aliases": ["Isa Wegner"], "sources": ["Axle (character)"], "pronouns": "She/her", "abilities": ["Drift", "Kickstart", "Nitro Gate"], "is_construction": false}
+{"id": "Ballistic", "type": "hero", "aliases": ["August Brinkman", "August Montgomery Brinkman"], "sources": ["Ballistic (character)"], "pronouns": "He/him", "abilities": ["Sling", "Tempest", "Whistler"], "is_construction": false}
+{"id": "Bangalore", "type": "hero", "aliases": ["Anita", "Anita Williams"], "sources": ["Bangalore (character)"], "pronouns": "She/Her", "abilities": ["Double Time", "Rolling Thunder", "Smoke Launcher"], "is_construction": false}
+{"id": "Bloodhound", "type": "hero", "aliases": ["Blóðhundr"], "sources": ["Bloodhound (character)"], "pronouns": "They/them", "abilities": ["Allfather's Cloak", "Eye of the Allfather", "Tracker"], "is_construction": false}
+{"id": "Catalyst", "type": "hero", "aliases": ["Tressa Crystal Smith", "Tressa Smith"], "sources": ["Catalyst (character)"], "pronouns": "She/her", "abilities": ["Barricade", "Dark Veil", "Piercing Spikes"], "is_construction": false}
+{"id": "Caustic", "type": "hero", "aliases": ["Alexander Maxwell Nox", "Alexander Nox", "Dr. Mikhael Caustic", "Mikhail Caustic"], "sources": ["Caustic (character)"], "pronouns": "He/him", "abilities": ["Field Research", "Nox Gas Grenade", "Nox Gas Trap"], "is_construction": false}
+{"id": "Conduit", "type": "hero", "aliases": ["Rowenna Valentina Coffey Divina"], "sources": ["Conduit (character)"], "pronouns": "She/her", "abilities": ["Energy Barricade", "Radiant Transfer", "Savior's Speed"], "is_construction": false}
+{"id": "Crypto", "type": "hero", "aliases": ["Hyeon Kim", "Tae Joon Park"], "sources": ["Crypto (character)"], "pronouns": "He/him", "abilities": ["Drone EMP", "Neurolink", "Surveillance Drone"], "is_construction": false}
+{"id": "Fade", "type": "hero", "aliases": ["Fade (Mobile)", "Ignacio Huamani", "Ignacio Huamaní"], "sources": ["Fade (character)"], "abilities": ["Flashback", "Phase Chamber", "Slipstream"], "is_construction": false}
+{"id": "Fuse", "type": "hero", "aliases": ["Walter Fitzroy", "Walter Fitzroy Jr."], "sources": ["Fuse (character)"], "pronouns": "He/him", "abilities": ["Grenadier", "Knuckle Cluster", "The Motherlode"], "is_construction": false}
+{"id": "Gibraltar", "type": "hero", "aliases": ["Gibby", "Makoa", "Makoa Gibraltar"], "sources": ["Gibraltar (character)"], "pronouns": "He/him", "abilities": ["Defensive Bombardment", "Dome of Protection", "Gun Shield"], "is_construction": false}
+{"id": "Horizon", "type": "hero", "aliases": ["Dr. Mary Somers", "Mary Somers"], "sources": ["Horizon (character)"], "pronouns": "She/her", "abilities": ["Black Hole", "Gravity Lift", "Spacewalk"], "is_construction": false}
+{"id": "Lifeline", "type": "hero", "aliases": ["Ajay", "Ajay Che", "Medic"], "sources": ["Lifeline (character)"], "pronouns": "She/her", "abilities": ["Combat Glide", "D.O.C. Halo", "D.O.C. Heal Drone"], "is_construction": false}
+{"id": "Loba", "type": "hero", "aliases": ["Greta Andrade", "Loba Andrade", "Rosie"], "sources": ["Loba (character)"], "pronouns": "She/her", "abilities": ["Black Market Boutique", "Burglar's Best Friend", "Eye for Quality"], "is_construction": false}
+{"id": "Mad Maggie", "type": "hero", "aliases": ["Maggie", "Mags", "Margaret Kohere", "Margaret Kōhere"], "sources": ["Mad Maggie (character)"], "pronouns": "She/her", "abilities": ["Riot Drill", "Warlord's Ire", "Wrecking Ball"], "is_construction": false}
+{"id": "Mirage", "type": "hero", "aliases": ["Elliot Witt", "Elliott", "Elliott Witt", "Witt"], "sources": ["Mirage (character)"], "pronouns": "He/him", "abilities": ["Life of the Party", "Now You See Me...", "Psyche Out"], "is_construction": false}
+{"id": "Newcastle", "type": "hero", "aliases": ["Jackson Williams", "Lamont Craig"], "sources": ["Newcastle (character)"], "pronouns": "He/him", "abilities": ["Castle Wall", "Mobile Shield", "Retrieve the Wounded"], "is_construction": false}
+{"id": "Octane", "type": "hero", "aliases": ["Octavio Silva"], "sources": ["Octane (character)"], "pronouns": "He/him", "abilities": ["Launch Pad", "Stim", "Swift Mend"], "is_construction": false}
+{"id": "Pathfinder", "type": "hero", "aliases": ["MRVN"], "sources": ["Pathfinder (character)"], "pronouns": "He/him", "abilities": ["Grappling Hook", "Insider Knowledge", "Zipline Gun"], "is_construction": false}
+{"id": "Rampart", "type": "hero", "aliases": ["Ramya Parekh"], "sources": ["Rampart (character)"], "pronouns": "She/her", "abilities": ["Amped Cover", "Battle Modder", "Mobile Minigun \"Sheila\""], "is_construction": false}
+{"id": "Revenant", "type": "hero", "aliases": ["Blackout", "Kaleb Cross"], "sources": ["Revenant (character)"], "pronouns": "He/him", "abilities": ["Assassin's Instinct", "Forged Shadows", "Shadow Pounce"], "is_construction": false}
+{"id": "Rhapsody", "type": "hero", "aliases": ["Linh My Vo", "Rhapsody (Mobile)", "Wu Meiling"], "sources": ["Rhapsody (character)"], "abilities": ["Gifted Ear", "Hype Anthem", "Rowdy's Rave"], "is_construction": false}
+{"id": "Seer", "type": "hero", "aliases": ["Obi Edolasim", "Pariah"], "sources": ["Seer (character)"], "pronouns": "He/him", "abilities": ["Exhibit", "Focus of Attention", "Heart Seeker"], "is_construction": false}
+{"id": "Sparrow", "type": "hero", "aliases": ["Enea Davide Guarino"], "sources": ["Sparrow (character)"], "pronouns": "He/him", "abilities": ["Double Jump", "Stinger Bolt", "Tracker Dart"], "is_construction": false}
+{"id": "Valkyrie", "type": "hero", "aliases": ["Kairi Imahara", "Valk"], "sources": ["Valkyrie (character)"], "pronouns": "She/her", "abilities": ["Missile Swarm", "Skyward Dive", "VTOL Jets"], "is_construction": false}
+{"id": "Vantage", "type": "hero", "aliases": ["Xiomara Contreras"], "sources": ["Vantage (character)"], "pronouns": "She/her", "abilities": ["Echo Relocation", "Sniper's Mark", "Spotter's Lens"], "is_construction": false}
+{"id": "Wattson", "type": "hero", "aliases": ["Natalie Paquette", "Watson"], "sources": ["Wattson (character)"], "pronouns": "She/her", "abilities": ["Interception Pylon", "Perimeter Security", "Spark of Genius"], "is_construction": false}
+{"id": "Wraith", "type": "hero", "aliases": ["Dr. Renee Blasey", "Dr. Renee H. Blasey", "Dr. Renee Hope Blasey", "Renee Blasey", "Renee H. Blasey", "Renee Hope Blasey"], "sources": ["Wraith (character)"], "pronouns": "She/her", "abilities": ["Dimensional Rift", "Into the Void", "Voices from the Void"], "is_construction": false}
+{"id": "A.", "type": "npc", "aliases": [], "sources": ["Minor characters#A."]}
+{"id": "Abram Rozerie", "type": "npc", "aliases": [], "sources": ["Minor characters#Abram Rozerie"]}
+{"id": "Adaeze Nwadiwe", "type": "npc", "aliases": [], "sources": ["Minor characters#Adaeze Nwadiwe"]}
+{"id": "Al Stern", "type": "npc", "aliases": [], "sources": ["Minor characters#Al Stern"]}
+{"id": "Alanza Andrade", "type": "npc", "aliases": [], "sources": ["Alanza Andrade"], "page_type_guessed": false}
+{"id": "Aleki Gibraltar", "type": "npc", "aliases": [], "sources": ["Minor characters#Aleki Gibraltar"]}
+{"id": "Amer Singh", "type": "npc", "aliases": [], "sources": ["Amer Singh"], "page_type_guessed": false}
+{"id": "Amélie Paquette", "type": "npc", "aliases": ["Dr. Amélie Paquette"], "sources": ["Amélie Paquette"], "page_type_guessed": false}
+{"id": "Anastasia Oliveira", "type": "npc", "aliases": [], "sources": ["Minor characters#Anastasia Oliveira"]}
+{"id": "Angela Fazia", "type": "npc", "aliases": [], "sources": ["Angela Fazia"], "page_type_guessed": false}
+{"id": "Aristeidis Terzeas", "type": "npc", "aliases": [], "sources": ["Minor characters#Aristeidis Terzeas"]}
+{"id": "Armen Fletcher", "type": "npc", "aliases": [], "sources": ["Minor characters#Armen Fletcher"]}
+{"id": "Arthur Rutherford Nox", "type": "npc", "aliases": [], "sources": ["Minor characters#Arthur Rutherford Nox"]}
+{"id": "Artur", "type": "npc", "aliases": [], "sources": ["Artur"], "page_type_guessed": false}
+{"id": "Bettelstrem", "type": "npc", "aliases": [], "sources": ["Minor characters#Bettelstrem"]}
+{"id": "Big Sister", "type": "npc", "aliases": [], "sources": ["Big Sister"], "page_type_guessed": false}
+{"id": "Bilal", "type": "npc", "aliases": [], "sources": ["Minor characters#Bilal"]}
+{"id": "Bob Woods", "type": "npc", "aliases": [], "sources": ["Minor characters#Bob Woods"]}
+{"id": "Boone", "type": "npc", "aliases": [], "sources": ["Boone"], "page_type_guessed": false}
+{"id": "Catelynne", "type": "npc", "aliases": [], "sources": ["Minor characters#Catelynne"]}
+{"id": "Cherisse Che", "type": "npc", "aliases": [], "sources": ["Cherisse Che"], "page_type_guessed": false}
+{"id": "Cheryl Amacci", "type": "npc", "aliases": [], "sources": ["Cheryl Amacci", "Minor characters#Cheryl Amacci"], "page_type_guessed": false}
+{"id": "Chico Sawtelle", "type": "npc", "aliases": [], "sources": ["Minor characters#Chico Sawtelle"]}
+{"id": "Cody Duncan", "type": "npc", "aliases": [], "sources": ["Minor characters#Cody Duncan"]}
+{"id": "Conan Shelley", "type": "npc", "aliases": [], "sources": ["Minor characters#Conan Shelley"]}
+{"id": "Creighton Sawtelle", "type": "npc", "aliases": [], "sources": ["Creighton Sawtelle"], "page_type_guessed": false}
+{"id": "DK", "type": "npc", "aliases": [], "sources": ["Minor characters#DK"]}
+{"id": "Darion Che", "type": "npc", "aliases": [], "sources": ["Darion Che"], "page_type_guessed": false}
+{"id": "Dion Bakar, Grimes and Nix", "type": "npc", "aliases": ["Dion Bakar", "Grimes", "Nix"], "sources": ["Minor characters#Dion Bakar, Grimes and Nix"]}
+{"id": "Eduardo Silva", "type": "npc", "aliases": [], "sources": ["Minor characters#Eduardo Silva"]}
+{"id": "Egobunma and Oluwademilade Edolasim", "type": "npc", "aliases": ["Egobunma Edolasim", "Oluwademilade Edolasim"], "sources": ["Minor characters#Egobunma and Oluwademilade Edolasim"]}
+{"id": "Elon, Ricky and Roger Witt", "type": "npc", "aliases": ["Elon Witt", "Ricky Witt", "Roger Witt"], "sources": ["Minor characters#Elon, Ricky and Roger Witt"]}
+{"id": "Evelyn Witt", "type": "npc", "aliases": [], "sources": ["Evelyn Witt"], "page_type_guessed": false}
+{"id": "Felicia and Ronald Williams", "type": "npc", "aliases": ["Felicia Williams", "Ronald Williams"], "sources": ["Minor characters#Felicia and Ronald Williams"]}
+{"id": "Forge", "type": "npc", "aliases": ["James 'Jimmy' McCormick"], "sources": ["Forge"], "page_type_guessed": false}
+{"id": "Francis", "type": "npc", "aliases": ["Frances"], "sources": ["Francis"], "page_type_guessed": false}
+{"id": "Franklin Humbert", "type": "npc", "aliases": [], "sources": ["Minor characters#Franklin Humbert"]}
+{"id": "Gabriel Mora and Roy House", "type": "npc", "aliases": ["Gabriel Mora", "Roy House"], "sources": ["Minor characters#Gabriel Mora and Roy House"]}
+{"id": "Gauge", "type": "npc", "aliases": [], "sources": ["Minor characters#Gauge"]}
+{"id": "Grace Rasheed", "type": "npc", "aliases": [], "sources": ["Minor characters#Grace Rasheed"]}
+{"id": "Gryz Witt", "type": "npc", "aliases": [], "sources": ["Minor characters#Gryz Witt"]}
+{"id": "Hannah", "type": "npc", "aliases": [], "sources": ["Minor characters#Hannah"]}
+{"id": "Heinrich Hammond", "type": "npc", "aliases": [], "sources": ["Minor characters#Heinrich Hammond"]}
+{"id": "Huamaní Family", "type": "npc", "aliases": [], "sources": ["Minor characters#Huamaní Family"]}
+{"id": "Jacob Young", "type": "npc", "aliases": [], "sources": ["Jacob Young", "Minor characters#Jacob Young"], "page_type_guessed": false}
+{"id": "Jaime", "type": "npc", "aliases": [], "sources": ["Jaime"], "page_type_guessed": false}
+{"id": "Jim", "type": "npc", "aliases": [], "sources": ["Minor characters#Jim"]}
+{"id": "Johann and Brigida", "type": "npc", "aliases": ["Johann", "Brigida"], "sources": ["Minor characters#Johann and Brigida"]}
+{"id": "Kewo", "type": "npc", "aliases": [], "sources": ["Minor characters#Kewo"]}
+{"id": "Kit Siang Phua", "type": "npc", "aliases": [], "sources": ["Minor characters#Kit Siang Phua"]}
+{"id": "Kuben Blisk", "type": "npc", "aliases": [], "sources": ["Kuben Blisk"], "page_type_guessed": false}
+{"id": "Larissa Craig", "type": "npc", "aliases": [], "sources": ["Minor characters#Larissa Craig"]}
+{"id": "Leeki", "type": "npc", "aliases": [], "sources": ["Minor characters#Leeki"]}
+{"id": "Lillian Peck", "type": "npc", "aliases": [], "sources": ["Lillian Peck"], "page_type_guessed": false}
+{"id": "Lisa Stone", "type": "npc", "aliases": [], "sources": ["Lisa Stone"], "page_type_guessed": false}
+{"id": "Lowell", "type": "npc", "aliases": [], "sources": ["Minor characters#Lowell"]}
+{"id": "Luc Paquette", "type": "npc", "aliases": [], "sources": ["Luc Paquette"], "page_type_guessed": false}
+{"id": "Lydia Edmont", "type": "npc", "aliases": [], "sources": ["Minor characters#Lydia Edmont"]}
+{"id": "Manny", "type": "npc", "aliases": [], "sources": ["Minor characters#Manny"]}
+{"id": "Marcos Andrade", "type": "npc", "aliases": [], "sources": ["Marcos Andrade"], "page_type_guessed": false}
+{"id": "Margo", "type": "npc", "aliases": [], "sources": ["Minor characters#Margo"]}
+{"id": "Marr and Skud", "type": "npc", "aliases": ["Marr", "Skud"], "sources": ["Minor characters#Marr and Skud"]}
+{"id": "Maxine Bateman", "type": "npc", "aliases": [], "sources": ["Minor characters#Maxine Bateman"]}
+{"id": "Medraut", "type": "npc", "aliases": [], "sources": ["Medraut"], "page_type_guessed": false}
+{"id": "Michael Gentile", "type": "npc", "aliases": ["Michael"], "sources": ["Michael Gentile"], "page_type_guessed": false}
+{"id": "Miko Gibraltar", "type": "npc", "aliases": [], "sources": ["Minor characters#Miko Gibraltar"]}
+{"id": "Mila Alexander", "type": "npc", "aliases": [], "sources": ["Mila Alexander"], "page_type_guessed": false}
+{"id": "Milly Delgado", "type": "npc", "aliases": [], "sources": ["Minor characters#Milly Delgado"]}
+{"id": "Minh Hà Lý", "type": "npc", "aliases": [], "sources": ["Minor characters#Minh Hà Lý"]}
+{"id": "Mouth", "type": "npc", "aliases": [], "sources": ["Minor characters#Mouth"]}
+{"id": "Ms. Tobin", "type": "npc", "aliases": [], "sources": ["Minor characters#Ms. Tobin"]}
+{"id": "Muzza", "type": "npc", "aliases": [], "sources": ["Minor characters#Muzza"]}
+{"id": "Mystik", "type": "npc", "aliases": ["Katerina Ticacek Nox"], "sources": ["Mystik"], "page_type_guessed": false}
+{"id": "Nathaniel Phua", "type": "npc", "aliases": [], "sources": ["Nathaniel Phua"], "page_type_guessed": false}
+{"id": "Newcastle's son", "type": "npc", "aliases": [], "sources": ["Minor characters#Newcastle's son"]}
+{"id": "Newton Somers", "type": "npc", "aliases": [], "sources": ["Newton Somers"], "page_type_guessed": false}
+{"id": "Nikolas Gentile", "type": "npc", "aliases": ["Nik", "Nikolas"], "sources": ["Nikolas Gentile"], "page_type_guessed": false}
+{"id": "Norma and Waldorf", "type": "npc", "aliases": ["Norma", "Waldorf"], "sources": ["Minor characters#Norma and Waldorf"]}
+{"id": "Norman Brennan", "type": "npc", "aliases": [], "sources": ["Minor characters#Norman Brennan"]}
+{"id": "Pio Gibraltar", "type": "npc", "aliases": [], "sources": ["Minor characters#Pio Gibraltar"]}
+{"id": "Pravina Reddy and Rose", "type": "npc", "aliases": ["Pravina Reddy", "Rose"], "sources": ["Minor characters#Pravina Reddy and Rose"]}
+{"id": "Quentin Willis", "type": "npc", "aliases": ["Q.W."], "sources": ["Quentin Willis"], "page_type_guessed": false}
+{"id": "Ransin Mandaleigh", "type": "npc", "aliases": [], "sources": ["Minor characters#Ransin Mandaleigh"]}
+{"id": "Reeves", "type": "npc", "aliases": [], "sources": ["Minor characters#Reeves"]}
+{"id": "Reginald", "type": "npc", "aliases": [], "sources": ["Minor characters#Reginald"]}
+{"id": "Rene", "type": "npc", "aliases": [], "sources": ["Minor characters#Rene"]}
+{"id": "Richard Witt", "type": "npc", "aliases": [], "sources": ["Richard Witt"], "page_type_guessed": false}
+{"id": "Rosie Casiello", "type": "npc", "aliases": [], "sources": ["Minor characters#Rosie Casiello"]}
+{"id": "S. Pebble", "type": "npc", "aliases": [], "sources": ["Minor characters#S. Pebble"]}
+{"id": "Sam Sheffield", "type": "npc", "aliases": [], "sources": ["Minor characters#Sam Sheffield"]}
+{"id": "Samaria", "type": "npc", "aliases": [], "sources": ["Minor characters#Samaria"]}
+{"id": "Sandringham Kelly", "type": "npc", "aliases": [], "sources": ["Sandringham Kelly", "Minor characters#Sandringham Kelly"], "page_type_guessed": false}
+{"id": "Scryer", "type": "npc", "aliases": ["Commander Scryer"], "sources": ["Scryer"], "page_type_guessed": false}
+{"id": "Shadow Revenant", "type": "npc", "aliases": ["Kaleb Cross"], "sources": ["Shadow Revenant"], "page_type_guessed": false}
+{"id": "Shayne Stella", "type": "npc", "aliases": [], "sources": ["Minor characters#Shayne Stella"]}
+{"id": "Skudge", "type": "npc", "aliases": [], "sources": ["Skudge"], "page_type_guessed": false}
+{"id": "Sok Leng Phua", "type": "npc", "aliases": [], "sources": ["Minor characters#Sok Leng Phua"]}
+{"id": "Subject 0", "type": "npc", "aliases": [], "sources": ["Minor characters#Subject 0"]}
+{"id": "Suraj Varma", "type": "npc", "aliases": [], "sources": ["Minor characters#Suraj Varma"]}
+{"id": "The Magistrate", "type": "npc", "aliases": ["Magistrate"], "sources": ["The Magistrate"], "page_type_guessed": false}
+{"id": "The Widow", "type": "npc", "aliases": [], "sources": ["The Widow"], "page_type_guessed": false}
+{"id": "Thorne", "type": "npc", "aliases": [], "sources": ["Minor characters#Thorne"]}
+{"id": "Torres Silva", "type": "npc", "aliases": ["Torres Eduardo Silva", "Duardo", "Duardo Silva"], "sources": ["Torres Silva"], "page_type_guessed": false}
+{"id": "Trev", "type": "npc", "aliases": [], "sources": ["Minor characters#Trev"]}
+{"id": "Vanessa", "type": "npc", "aliases": [], "sources": ["Minor characters#Vanessa"]}
+{"id": "Victor Maldera", "type": "npc", "aliases": [], "sources": ["Victor Maldera"], "page_type_guessed": false}
+{"id": "Viper", "type": "npc", "aliases": [], "sources": ["Viper"], "page_type_guessed": false}
+{"id": "Vittoria De Luca", "type": "npc", "aliases": [], "sources": ["Minor characters#Vittoria De Luca"]}
+{"id": "Voidwalker Wraith", "type": "npc", "aliases": ["Dr. Renee Hope Blasey"], "sources": ["Voidwalker Wraith"], "page_type_guessed": false}
+{"id": "Williams siblings", "type": "npc", "aliases": [], "sources": ["Minor characters#Williams siblings"]}
+{"id": "Woz", "type": "npc", "aliases": [], "sources": ["Minor characters#Woz"]}
+{"id": "Xenia Contreras", "type": "npc", "aliases": ["Xenia"], "sources": ["Xenia Contreras"], "page_type_guessed": false}
+{"id": "Yoko Zepnewski", "type": "npc", "aliases": [], "sources": ["Minor characters#Yoko Zepnewski"]}
+{"id": "Z.", "type": "npc", "aliases": [], "sources": ["Minor characters#Z."]}
+{"id": "Zhou", "type": "npc", "aliases": [], "sources": ["Minor characters#Zhou"]}
+{"id": "AI Logic", "type": "organization", "aliases": [], "sources": ["Factions#AI Logic"]}
+{"id": "Altamirano Armory", "type": "organization", "aliases": [], "sources": ["Factions#Altamirano Armory"]}
+{"id": "Apex Predators", "type": "organization", "aliases": [], "sources": ["Apex Predators"], "page_type_guessed": false}
+{"id": "Black Rattler", "type": "organization", "aliases": [], "sources": ["Factions#Black Rattler"]}
+{"id": "Boreas Science Division", "type": "organization", "aliases": [], "sources": ["Factions#Boreas Science Division"]}
+{"id": "Burrell Defense", "type": "organization", "aliases": [], "sources": ["Factions#Burrell Defense"]}
+{"id": "Chevrex", "type": "organization", "aliases": [], "sources": ["Chevrex", "Factions#Chevrex"], "page_type_guessed": false}
+{"id": "Cleo Recovery Council", "type": "organization", "aliases": [], "sources": ["Factions#Cleo Recovery Council"]}
+{"id": "Clessidra Rossa", "type": "organization", "aliases": [], "sources": ["Factions#Clessidra Rossa"]}
+{"id": "Cracked Talon", "type": "organization", "aliases": [], "sources": ["Factions#Cracked Talon"]}
+{"id": "Dragon Company", "type": "organization", "aliases": [], "sources": ["Factions#Dragon Company"]}
+{"id": "ECHO", "type": "organization", "aliases": [], "sources": ["Factions#ECHO"]}
+{"id": "Emerald Leviathan", "type": "organization", "aliases": [], "sources": ["Factions#Emerald Leviathan"]}
+{"id": "Emslie Tactical", "type": "organization", "aliases": [], "sources": ["Factions#Emslie Tactical"]}
+{"id": "Forgotten Families", "type": "organization", "aliases": [], "sources": ["Factions#Forgotten Families"]}
+{"id": "Frontier Militia", "type": "organization", "aliases": [], "sources": ["Factions#Frontier Militia"]}
+{"id": "Hammond Robotics", "type": "organization", "aliases": ["Hammond", "Hammond Engineering"], "sources": ["Hammond Robotics"], "page_type_guessed": false}
+{"id": "Holdener Arms", "type": "organization", "aliases": [], "sources": ["Factions#Holdener Arms"]}
+{"id": "Humbert Labs", "type": "organization", "aliases": [], "sources": ["Factions#Humbert Labs"]}
+{"id": "Interstellar Manufacturing Corporation", "type": "organization", "aliases": ["IMC"], "sources": ["Interstellar Manufacturing Corporation"], "page_type_guessed": false}
+{"id": "Kodai", "type": "organization", "aliases": [], "sources": ["Factions#Kodai"]}
+{"id": "Lastimosa Armory", "type": "organization", "aliases": [], "sources": ["Factions#Lastimosa Armory"]}
+{"id": "Locust Network", "type": "organization", "aliases": [], "sources": ["Factions#Locust Network"]}
+{"id": "Mercenary Syndicate", "type": "organization", "aliases": ["Syndicate", "Syndicate Alliance of Free Worlds", "The Syndicate"], "sources": ["Mercenary Syndicate"], "page_type_guessed": false}
+{"id": "National Alliance of Boreas", "type": "organization", "aliases": [], "sources": ["Factions#National Alliance of Boreas"]}
+{"id": "Paradinha Arsenal", "type": "organization", "aliases": [], "sources": ["Factions#Paradinha Arsenal"]}
+{"id": "Project Iris", "type": "organization", "aliases": [], "sources": ["Project Iris", "Factions#Project Iris"], "page_type_guessed": false}
+{"id": "Proteus", "type": "organization", "aliases": [], "sources": ["Factions#Proteus"]}
+{"id": "Pythas", "type": "organization", "aliases": [], "sources": ["Factions#Pythas"]}
+{"id": "S.A.R.A.S.", "type": "organization", "aliases": ["SARAS", "Search and Rescue Association of Solace"], "sources": ["S.A.R.A.S.", "Factions#S.A.R.A.S."], "page_type_guessed": false}
+{"id": "SWCC", "type": "organization", "aliases": [], "sources": ["Factions#SWCC"]}
+{"id": "Salvo M.C.", "type": "organization", "aliases": [], "sources": ["Factions#Salvo M.C."]}
+{"id": "Silva Pharmaceuticals", "type": "organization", "aliases": ["Silva Pharmaceutical"], "sources": ["Silva Pharmaceuticals"], "page_type_guessed": false}
+{"id": "Siwhan Industries", "type": "organization", "aliases": [], "sources": ["Factions#Siwhan Industries"]}
+{"id": "Syndicate Corps", "type": "organization", "aliases": [], "sources": ["Factions#Syndicate Corps"]}
+{"id": "The Sisters", "type": "organization", "aliases": [], "sources": ["Factions#The Sisters"]}
+{"id": "Vinson Dynamics", "type": "organization", "aliases": [], "sources": ["Factions#Vinson Dynamics"]}
+{"id": "Wonyeon", "type": "organization", "aliases": [], "sources": ["Factions#Wonyeon"]}
+{"id": "Bonsai Plaza", "type": "place", "aliases": [], "sources": ["Bonsai Plaza"], "page_type_guessed": true}
+{"id": "Boreas", "type": "place", "aliases": [], "sources": ["Boreas"], "page_type_guessed": true}
+{"id": "Broken Moon", "type": "place", "aliases": [], "sources": ["Broken Moon"], "page_type_guessed": true}
+{"id": "Climatizer", "type": "place", "aliases": [], "sources": ["Climatizer"], "page_type_guessed": true}
+{"id": "Core Systems", "type": "place", "aliases": [], "sources": ["Planets and systems#Core Systems"]}
+{"id": "Gaea", "type": "place", "aliases": ["New Antillia", "Suotamo"], "sources": ["Gaea"], "page_type_guessed": true}
+{"id": "Gridiron", "type": "place", "aliases": [], "sources": ["Gridiron"], "page_type_guessed": true}
+{"id": "Kings Canyon", "type": "place", "aliases": ["Canyonlands", "King's Canyon"], "sources": ["Kings Canyon"], "page_type_guessed": true}
+{"id": "Lava Siphon", "type": "place", "aliases": [], "sources": ["Lava Siphon"], "page_type_guessed": true}
+{"id": "Olympus", "type": "place", "aliases": ["Cloudcity"], "sources": ["Olympus"], "page_type_guessed": true}
+{"id": "Psamathe", "type": "place", "aliases": ["Malta"], "sources": ["Psamathe"], "page_type_guessed": true}
+{"id": "Págos", "type": "place", "aliases": [], "sources": ["Págos"], "page_type_guessed": true}
+{"id": "Salvo", "type": "place", "aliases": [], "sources": ["Salvo"], "page_type_guessed": true}
+{"id": "Ship Fall", "type": "place", "aliases": [], "sources": ["Ship Fall"], "page_type_guessed": true}
+{"id": "Solace", "type": "place", "aliases": ["Harris Valley", "Paradise Lounge", "Solace City"], "sources": ["Solace"], "page_type_guessed": true}
+{"id": "Storm Point", "type": "place", "aliases": [], "sources": ["Storm Point"], "page_type_guessed": true}
+{"id": "Talos", "type": "place", "aliases": [], "sources": ["Talos"], "page_type_guessed": true}
+{"id": "The Frontier", "type": "place", "aliases": [], "sources": ["Planets and systems#The Frontier"]}
+{"id": "The Outlands", "type": "place", "aliases": [], "sources": ["Planets and systems#The Outlands"]}
+{"id": "Thunderdome (POI)", "type": "place", "aliases": ["Thunderdome"], "sources": ["Thunderdome (POI)"], "page_type_guessed": true}
+{"id": "Typhon", "type": "place", "aliases": [], "sources": ["Typhon"], "page_type_guessed": true}
+{"id": "World's Edge", "type": "place", "aliases": ["Desertlands", "New Dawn"], "sources": ["World's Edge"], "page_type_guessed": true}
