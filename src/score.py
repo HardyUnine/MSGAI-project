@@ -1,13 +1,11 @@
-"""Score the hero generator against the lore in pages.jsonl.
+"""benchmark: generate the 60 heroes and score them
 
-    python src/score.py baseline            generate the benchmark (20 requests x 3 seeds = 60 heroes) and score it
-    python src/score.py baseline --quick    only the first 4 requests (12 heroes, the original benchmark, ~12 min)
-    python src/score.py baseline --rescore  score results/runs/baseline.jsonl again without generating (after changing a check)
-    python src/score.py no_sheet --set=world_sheet=false    change a setting of heroes.py for this run only (ablation)
-    python src/score.py no_sheet --set=world_sheet=false --resume   carry on a stopped run from results/runs/no_sheet.partial.jsonl
-    python src/score.py final_s2 --seeds=10,11,12    the same benchmark with other seeds (repeat runs for error bars)
-
-Every run is appended to runs.csv, so you can compare runs before and after a tweak.
+python src/score.py <name>                      generate + score
+python src/score.py <name> --quick              first 4 requests only
+python src/score.py <name> --rescore            score results/runs/<name>.jsonl again
+python src/score.py <name> --set=world_sheet=false   change a setting
+python src/score.py <name> --resume             continue a stopped run
+python src/score.py <name> --seeds=10,11,12
 """
 import csv
 import json
@@ -18,8 +16,8 @@ from collections import Counter
 from itertools import combinations
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent.parent   # the project folder (the scripts live in src/)
-REQUESTS = [  # the first 4 are the original benchmark (--quick); the other 16 add roles, lore anchors and tones
+HERE = Path(__file__).resolve().parent.parent
+REQUESTS = [  #first 4 = --quick
     "A ranged weapon-damage hero with a bow and arrow.",
     "A support hero who keeps allies alive with spirit magic.",
     "A tank hero who protects a part of New York.",
@@ -52,18 +50,15 @@ def has_word(term, text):
     return re.search(r"\b" + re.escape(term) + r"\b", text, flags=re.I) is not None
 
 
-# ======================================================================
-# What the lore says (all built from pages.jsonl)
-# ======================================================================
 PAGES = [json.loads(line) for line in open(HERE / "data" / "deadlock" / "pages.jsonl", encoding="utf-8")]
 
-# real factions = the wiki's "Groups" pages and their aliases (same as the pilot)
+#real factions = "Groups" pages + aliases
 REAL_FACTIONS = {"soho coven"}
 for p in PAGES:
     if "Groups" in as_list(p.get("categories")) and p["title"] not in ("Brands", "Magical creatures"):
         REAL_FACTIONS.add(p["title"].lower().replace("the ", ""))
         REAL_FACTIONS.update(a.lower().replace("the ", "") for a in as_list(p.get("aliases")) if len(a) > 3)
-# the Patrons (Hidden King, Archmother) are gods with followers: "The Hidden King's Court" is a real side, not invented
+# followers of the gods count too (Hidden King's Court...)
 for p in PAGES:
     if "Lore:Gods" in as_list(p.get("categories")) and p["title"] != "Patron":
         REAL_FACTIONS.update(n.lower().replace("the ", "") for n in [p["title"]] + as_list(p.get("aliases"))
@@ -72,7 +67,7 @@ GENERIC = {"none", "neutral", "independent", "unknown", "support", "civilian", "
            "hunter", "huntress", "spirit", "order", "ritual", "ritualist", "new york", "new york city", "wanderer",
            "bounty hunter", "freelance", "freelancer", "vigilante", "solo"}
 
-# lore terms = names of non-hero lore pages (places, groups, events) and their aliases -> page
+# lore term -> page
 META_PAGES = {"Lore", "Storyline", "Hero backstories", "Brands", "Minor characters", "Magical creatures",
               "United States of America"}
 TOO_GENERIC = {"ancient", "ancients", "god", "hell", "king", "map", "menu", "novel", "jar", "urn", "idol", "throne",
@@ -88,27 +83,26 @@ for p in PAGES:
                 LORE_TERMS[term] = p["title"]
 LORE_TERMS.update({"ritual": "Ritual", "new york": "New York"})
 
-# existing heroes, their name parts ("Lady Geist" -> lady, geist) and aliases
 HEROES = sorted({p["entity"] for p in PAGES if p.get("entity_type") == "hero" and p.get("role") == "base"})
-HERO_NAMES = {}   # name or name part or alias -> hero
+HERO_NAMES = {}  # name part -> hero
 for p in PAGES:
     if p.get("entity_type") == "hero" and p.get("role") == "base":
         for n in [p["entity"]] + p["entity"].split() + as_list(p.get("aliases")):
             if len(n) > 3 and n.lower() not in {"lady", "the doorman", "deadman", "nurse", "grey", "king"}:
                 HERO_NAMES[n.lower()] = p["entity"]
 
-# every word the wiki uses: a capitalised name in a hero's story that the wiki never uses was invented
+# all words in the wiki, to find invented names
 WIKI_WORDS = set()
 for p in PAGES:
     WIKI_WORDS.update(re.findall(r"[a-z]+", (p["title"] + " " + p["wikitext"] + " " + (p.get("official_lore") or "")
                                               + " " + " ".join(as_list(p.get("aliases")))).lower()))
 
-# real-world places and plain geography words: not in the wiki, but not invented lore either
+#real places, these are fine
 REAL_WORLD = {"kyoto", "tokyo", "kagoshima", "bowery", "brooklyn", "manhattan", "harlem", "queens", "bronx",
               "adirondacks", "tahoe", "vermont", "navy", "river", "lake", "valley", "northern", "southern", "ninth",
               "westside", "waterfront"}
 
-# stock fantasy names the model loves (same list as the ban in heroes.py, fixed here so every run is scored the same)
+#same as banned_names in heroes.py
 STOCK_NAMES = ["Elara", "Elias", "Lysandra", "Silas", "Kael", "Seraphine", "Lyra", "Aria", "Vex", "Vey", "Vale",
                "Vane", "Vance", "Voss", "Vire", "Vesper", "Thorne", "Thorn"]
 
@@ -141,9 +135,6 @@ CLICHES = ["fiercely independent", "fiercely loyal", "stop at nothing", "soft sp
 FIELDS = ["name", "faction", "role", "appearance", "background", "personality", "abilities"]
 
 
-# ======================================================================
-# Checks for one hero
-# ======================================================================
 def valid(h):
     return (isinstance(h, dict) and all(isinstance(h.get(f), str) and h[f].strip() for f in FIELDS[:-1])
             and isinstance(h.get("abilities"), list) and len(h["abilities"]) == 4
@@ -168,10 +159,10 @@ def invented_names(h):
     found = set()
     for m in re.finditer(r"\b([A-Z][a-z]{2,})\b", text):
         before = text[:m.start()].rstrip(" \"'“(")
-        if not before or before[-1] in ".!?:\n":     # sentence start: capitalised anyway
+        if not before or before[-1] in ".!?:\n":  #start of a sentence
             continue
         w = m.group(1).lower()
-        if w.endswith("s") and w[:-1] in WIKI_WORDS:  # plural of a wiki word ("Maelstroms")
+        if w.endswith("s") and w[:-1] in WIKI_WORDS:  # plural
             continue
         if w not in WIKI_WORDS and w not in own and w not in REAL_WORLD:
             found.add(m.group(1))
@@ -195,11 +186,11 @@ def check(h, request):
         "name": h["name"],
         "faction": h["faction"],
         "faction_kind": faction_kind(h["faction"]),
-        "lore_pages": lore,                      # real places/groups/events the story uses
-        "invented": invented_names(h),           # names the wiki has never heard of
-        "name_reuse": reused,                    # name (or part of it) is an existing hero
-        "relative_of": relative,                 # "Yamato's son", "sister of Haze"
-        "stock_name": stock_name(h["name"]),     # Elara, Voss, or a respelling (Virel, Vonn)
+        "lore_pages": lore,
+        "invented": invented_names(h),
+        "name_reuse": reused,
+        "relative_of": relative,  # "Yamato's son"
+        "stock_name": stock_name(h["name"]),
         "heroes_mentioned": mentioned,
         "bg_words": bg,
         "bg_ok": 150 <= bg <= 250,
@@ -207,9 +198,7 @@ def check(h, request):
     }
 
 
-# ======================================================================
-# Scores (0-100). Invalid heroes get 0 on everything.
-# ======================================================================
+# scores out of 100, invalid hero = 0
 def hero_scores(c):
     if not c["valid"]:
         return {"format": 0, "consistency": 0, "novelty": 0}
@@ -247,18 +236,17 @@ def run_scores(heroes, checks):
     sims = [len(a & b) / max(1, len(a | b))
             for a, b in combinations([trigrams(h["background"]) for h, _ in ok], 2)]
 
-    # names: "Elara Vex" and "Elara Vey" are the same name -> compare the first 4 letters of the first name
+    #first 4 letters of the first name (Elara Vex = Elara Vey)
     stems = [c["name"].split()[0].lower()[:4] for _, c in ok]
     name_stems = len(set(stems)) / n
 
-    # factions: distinct, and how many share their most common word ("Order" in 9 of 12)
-    # capped at 10 (the number of real factions), so a 60-hero run that uses all 10 still gets full marks
+    # capped at 10, there are only 10 real factions
     distinct = len({c["faction"].lower().replace("the ", "").strip() for _, c in ok})
     factions = min(1.0, distinct / min(n, 10))
     fwords = [w for _, c in ok for w in {x for x in re.findall(r"[a-z]{3,}", c["faction"].lower()) if x not in STOP}]
     faction_word, faction_count = top_share(fwords)
 
-    # story opening: the first two words that aren't the hero's name ("was once", "born in")
+    # first 2 words that are not the name
     openings = []
     for h, c in ok:
         name = set(re.findall(r"[a-z]+", c["name"].lower()))
@@ -272,11 +260,10 @@ def run_scores(heroes, checks):
         "unique_factions": f"{distinct}/{n}",
         "faction_template": f"'{faction_word}' in {faction_count}/{n}",
         "opening_template": f"'{opening}' in {opening_count}/{n}",
-        "repetition": round(sum(sims) / len(sims), 3),   # shared 3-word phrases between backgrounds
+        "repetition": round(sum(sims) / len(sims), 3),
     }
 
 
-# ======================================================================
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -290,26 +277,26 @@ def main():
         rows = [json.loads(line) for line in open(path, encoding="utf-8")]
         settings = rows[0].get("settings", {})
     else:
-        import heroes as gen   # loads the model
-        for arg in sys.argv[2:]:          # --set key=value (JSON value): change one setting for this run only
+        import heroes as gen  # loads the model
+        for arg in sys.argv[2:]:
             if arg.startswith("--set="):
                 key, value = arg[len("--set="):].split("=", 1)
                 if key not in gen.SETTINGS:
                     sys.exit(f"unknown setting {key}")
                 try:
                     gen.SETTINGS[key] = json.loads(value)
-                except json.JSONDecodeError:  # plain text such as words (the shell may strip the quotes)
+                except json.JSONDecodeError:
                     gen.SETTINGS[key] = value
                 print(f"setting {key} = {gen.SETTINGS[key]}")
         settings = gen.SETTINGS
         requests = REQUESTS[:4] if "--quick" in sys.argv else REQUESTS
         seeds = SEEDS
-        for arg in sys.argv[2:]:          # --seeds=10,11,12: same benchmark with other seeds (repeat runs, error bars)
+        for arg in sys.argv[2:]:
             if arg.startswith("--seeds="):
                 seeds = [int(x) for x in arg[len("--seeds="):].split(",")]
         print(f"{len(requests)} requests x {len(seeds)} seeds {seeds} = {len(requests) * len(seeds)} heroes")
-        rows, used = [], []   # used = (name, faction) of heroes made so far in this run
-        part_path = path.with_suffix(".partial.jsonl")   # saved as we go (crash / stop = not lost)
+        rows, used = [], []
+        part_path = path.with_suffix(".partial.jsonl")  #saved as we go
         if "--resume" in sys.argv and part_path.exists():
             rows = [json.loads(line) for line in open(part_path, encoding="utf-8") if line.strip()]
             used = [(str(x["hero"]["name"]), str(x["hero"].get("faction") or "")) for x in rows
@@ -328,7 +315,8 @@ def main():
                 rows.append({"request": r, "seed": seed, "seconds": round(time.time() - t, 1),
                              "tries": gen.LAST_TRIES,
                              "sources": sources, "hero": hero, "raw": text, "settings": settings})
-                print(f"request {r} seed {seed}: {hero['name'] if isinstance(hero, dict) and 'name' in hero else 'INVALID'}"
+                print(f"request {r} seed {seed}: "
+                      f"{hero['name'] if isinstance(hero, dict) and 'name' in hero else 'INVALID'}"
                       f" ({rows[-1]['seconds']}s, {gen.LAST_TRIES} tries)", flush=True)
                 partial.write(json.dumps(rows[-1], ensure_ascii=False) + "\n")
                 partial.flush()

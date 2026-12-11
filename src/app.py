@@ -1,19 +1,6 @@
-"""Hero creator app: describe a hero, pick the creation options, and save the hero sheet and its portrait.
-
-    python src/app.py            then open http://127.0.0.1:7860 in a browser
-
-Uses the same code as the experiments: heroes.make_hero (final setup of the report) for the hero, and for the
-portrait either SDXL as in the report (portraits.generate: LoRA 0.85 + look v2 + anatomy negatives; default, the most
-like the game) or FLUX 3 Klein + our FLUX LoRA (flux_portrait.py: better hands and weapons, but less like the game's art,
-steps 24-25). The GPU (16 GB) cannot hold Qwen3-4B and an
-image model at once, so the app frees one before loading the other: the first hero after a portrait reloads Qwen
-(~10 s), and every portrait loads its models (~20-60 s) on top of the drawing time.
-
-Each creation is saved in <output folder>/<hero name>/ as:
-    hero.json       the hero (name, faction, role, appearance, background, personality, abilities)
-    hero.md         the same as a readable page
-    portrait.png    the portrait (if asked)
-    settings.json   every option used, the request, timings and the wiki sections the hero was based on
+"""gradio app to make a hero + portrait
+python src/app.py   (then go to http://127.0.0.1:7860)
+saves hero.json, hero.md, portrait.png and settings.json in <output folder>/<hero name>/
 """
 import gc
 import json
@@ -23,17 +10,18 @@ import tempfile
 import time
 from pathlib import Path
 
-import heroes as gen          # sets the flash-attention variable before torch is imported
+import heroes as gen  # has to be before torch
 import portraits as P
 import flux_portrait as F
 import torch
 import gradio as gr
 
-HERE = Path(__file__).resolve().parent.parent   # the project folder (the scripts live in src/)
-DEFAULTS = dict(gen.SETTINGS)          # the final setup; each creation starts from it
-USED = []                              # (name, faction) of heroes made in this session: "avoid repeats" uses it
+HERE = Path(__file__).resolve().parent.parent
+DEFAULTS = dict(gen.SETTINGS)
+USED = []  #heroes made in this session
 HAS_LORA = (HERE / "loras" / "sdxl" / "step2000").exists()
-HAS_RENDERS = (HERE / "data" / "deadlock" / "renders").exists() and any((HERE / "data" / "deadlock" / "renders").glob("*.png"))
+HAS_RENDERS = ((HERE / "data" / "deadlock" / "renders").exists()
+               and any((HERE / "data" / "deadlock" / "renders").glob("*.png")))
 HAS_FLUX = F.AVAILABLE
 HAS_FLUX_LORA = (F.LORA_DIR / "step2000").exists()
 
@@ -45,7 +33,6 @@ def free_qwen():
 
 
 def shorten(appearance):
-    """The appearance text as a short visual prompt (portraits.py's SHORTEN_V2), with the Qwen model already loaded."""
     msgs = [{"role": "user", "content": P.SHORTEN_V2 + appearance}]
     ids = gen.tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt",
                                       return_dict=True)["input_ids"].to("cuda")
@@ -74,7 +61,7 @@ def create(request, out_folder, seed, world_sheet, avoid_repeats, max_tries, par
         raise gr.Error("Describe the hero you want first.")
     out_root = Path(out_folder or (HERE / "results" / "creations")).expanduser()
 
-    # ---- 1. the hero (Qwen3-4B)
+    # hero
     gen.SETTINGS.update(DEFAULTS)
     gen.SETTINGS.update(world_sheet=world_sheet, avoid_repeats=avoid_repeats, max_tries=int(max_tries),
                         parallel=int(parallel), temperature=float(temperature), k=int(k))
@@ -89,7 +76,7 @@ def create(request, out_folder, seed, world_sheet, avoid_repeats, max_tries, par
     USED.append((str(hero["name"]), str(hero.get("faction") or "")))
 
     folder = out_root / safe_name(hero["name"])
-    if folder.exists():                                        # never overwrite an earlier creation
+    if folder.exists():  # don't overwrite
         folder = out_root / f"{safe_name(hero['name'])}_{time.strftime('%Y%m%d-%H%M%S')}"
     folder.mkdir(parents=True, exist_ok=True)
     md = as_markdown(hero, request)
@@ -98,7 +85,7 @@ def create(request, out_folder, seed, world_sheet, avoid_repeats, max_tries, par
     info = {"request": request, "seed": int(seed), "hero_seconds": round(hero_s, 1), "tries": gen.LAST_TRIES,
             "hero_settings": {k_: v for k_, v in gen.SETTINGS.items() if k_ != "banned_names"}, "sources": sources}
 
-    # ---- 2a. the portrait (FLUX 3 + LoRA)
+    #portrait with flux
     image = None
     if make_portrait and model == "flux3":
         progress(0.55, desc="Writing the full scene caption for FLUX 3")
@@ -110,10 +97,11 @@ def create(request, out_folder, seed, world_sheet, avoid_repeats, max_tries, par
         F.draw(text, int(flux_steps), int(seed), "step2000", float(flux_lora)).save(folder / "portrait.png")
         image = str(folder / "portrait.png")
         info["portrait"] = {"model": "FLUX 3 Image Klein (distilled)", "caption": text, "steps": int(flux_steps),
-                            "lora": ["loras/flux3/step2000", float(flux_lora)] if HAS_FLUX_LORA and flux_lora > 0 else None,
+                            "lora": (["loras/flux3/step2000", float(flux_lora)]
+                                     if HAS_FLUX_LORA and flux_lora > 0 else None),
                             "style": flux_style, "seed": int(seed), "seconds": round(time.time() - t, 1),
                             "peak_gb": round(torch.cuda.max_memory_allocated() / 2**30, 1)}
-    # ---- 2b. the portrait (SDXL, as in the report)
+    # portrait with sdxl
     elif make_portrait:
         short = {}
         if portrait_prompt == "llm":
@@ -128,7 +116,8 @@ def create(request, out_folder, seed, world_sheet, avoid_repeats, max_tries, par
                                            int(steps), Path(tmp), style_kind, float(style_scale), lora, look, anatomy)
             shutil.copy(Path(tmp) / "00.png", folder / "portrait.png")
         image = str(folder / "portrait.png")
-        info["portrait"] = {"model": "SDXL", "prompt": portrait_prompt, "short_prompt": short.get("0"), "steps": int(steps),
+        info["portrait"] = {"model": "SDXL", "prompt": portrait_prompt, "short_prompt": short.get("0"),
+                            "steps": int(steps),
                             "lora": list(lora) if lora else None, "look": look, "anatomy_negatives": anatomy,
                             "style": style_kind, "style_scale": float(style_scale) if style_kind != "none" else None,
                             "seconds": round(times[0], 1), "peak_gb": round(peak, 1)}
@@ -142,7 +131,8 @@ def create(request, out_folder, seed, world_sheet, avoid_repeats, max_tries, par
 
 
 with gr.Blocks(title=f"{gen.GAME_TITLE} hero creator") as demo:
-    gr.Markdown(f"# {gen.GAME_TITLE} hero creator\nDescribe a hero, choose the options, and the hero sheet and portrait are "
+    gr.Markdown(f"# {gen.GAME_TITLE} hero creator\nDescribe a hero, choose the options, and the hero sheet and "
+                "portrait are "
                 "saved in the output folder. Defaults = the final setup of our report.")
     with gr.Row():
         with gr.Column(scale=1):
@@ -164,7 +154,8 @@ with gr.Blocks(title=f"{gen.GAME_TITLE} hero creator") as demo:
             model = gr.Radio([("SDXL + Deadlock LoRA (most like the game)", "sdxl"),
                               ("FLUX 3 Klein + LoRA (better hands, less like the game)", "flux3")],
                              value="sdxl", interactive=HAS_FLUX,
-                             label="Portrait model" + ("" if HAS_FLUX else " (models/flux3 or models/flux3_base missing)"))
+                             label="Portrait model"
+                                   + ("" if HAS_FLUX else " (models/flux3 or models/flux3_base missing)"))
             with gr.Accordion("Portrait options (FLUX 3)", open=False):
                 flux_steps = gr.Slider(8, 32, value=16, step=1, label="Steps (the distilled model is made for 16)")
                 flux_lora = gr.Slider(0.0, 1.2, value=1.0 if HAS_FLUX_LORA else 0.0, step=0.05,
@@ -195,17 +186,12 @@ with gr.Blocks(title=f"{gen.GAME_TITLE} hero creator") as demo:
         with gr.Column(scale=1):
             portrait = gr.Image(label="Portrait", type="filepath", height=512)
             sheet = gr.Markdown()
-    # presets: the same component order for both buttons
+    #same order for both buttons
     preset_fields = [world_sheet, avoid_repeats, max_tries, parallel, temperature, k, make_portrait, portrait_prompt,
                      lora_on, lora_scale, look, anatomy, steps, style, style_scale,
                      model, flux_steps, flux_lora, flux_style, preset_note]
     flux_lora_default = 1.0 if HAS_FLUX_LORA else 0.0
-    # Max quality = the most compute that fits in 16 GB, with the best portrait settings we measured.
-    # best-of-5 (parallel 5) ran in 16 GB in the compute sweep (step 13); more tries/answers did not score higher
-    # than 3x3 there (93.2), so this mostly buys safety on hard requests, at ~2-3x the time of the defaults.
-    # Portrait: LoRA 0.85 + v2 + anatomy negatives (steps 21-22), 50 steps for finer detail; IP-Adapter stays off
-    # (it changed the heroes and made them less like their text, step 20-21).
-    # SDXL stays the portrait model: FLUX 3 + LoRA fixed hands but looked less like the game (steps 24-25).
+    # max = most that fits in 16gb
     MAX = [True, True, 5, 5, 0.8, 6, True, "llm", HAS_LORA, 0.85, "v2", True, 50, "none", 0.3,
            "sdxl", 16, flux_lora_default, "bright",
            "**Max quality**: 5 tries × 5 answers, 50 portrait steps (SDXL + LoRA). Expect about 2–4 min per hero and "
@@ -222,4 +208,4 @@ with gr.Blocks(title=f"{gen.GAME_TITLE} hero creator") as demo:
              [sheet, portrait, status])
 
 if __name__ == "__main__":
-    demo.queue(default_concurrency_limit=1).launch(inbrowser=True)   # one creation at a time (one GPU)
+    demo.queue(default_concurrency_limit=1).launch(inbrowser=True)  # one at a time, one gpu

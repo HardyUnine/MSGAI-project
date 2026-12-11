@@ -1,14 +1,7 @@
-"""Train a style LoRA for SDXL on the official hero renders, so portraits look like the game.
-
-    python src/train_lora.py captions        Qwen3-4B turns each hero's wiki "Appearance" section into a short caption
-    python src/train_lora.py cache           crops of each render -> VAE latents + text embeddings (lora/cache.pt)
-    python src/train_lora.py train [--steps=1500] [--rank=16] [--lr=1e-4] [--res=1024]
-
-Only the 36 non-test heroes are used: the renders of the 8 hidden test heroes stay unseen, so portraits.py can still use
-them to measure the style. Every caption starts with the trigger word TRIGGER, followed by a description in the same
-format as the portrait prompts, so the LoRA learns the look while the caption carries the content.
-LoRA = small low-rank matrices added to the attention layers of the UNet; the 2.6B base weights stay frozen.
-The renders are Valve's art (renders/): keep them, the cache and the LoRA out of the repo.
+"""sdxl style lora on the hero renders (not the 8 test heroes)
+python src/train_lora.py captions
+python src/train_lora.py cache
+python src/train_lora.py train --steps=1500 --rank=16 --lr=1e-4
 """
 import gc
 import json
@@ -20,16 +13,17 @@ import sys
 import time
 from pathlib import Path
 
-os.environ.setdefault("TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL", "1")   # flash attention on AMD, as in heroes.py
+os.environ.setdefault("TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL", "1")
 import torch
 
-HERE = Path(__file__).resolve().parent.parent   # the project folder (the scripts live in src/)
+HERE = Path(__file__).resolve().parent.parent
 OUT = HERE / "loras" / "sdxl"
 TRIGGER = "dlkstyle"
-TEST_HEROES = ["Mina", "Vindicta", "Viscous", "Kelvin", "Holliday", "Calico", "Sinclair", "Wraith"]   # as in heroes.py
-CROPS = 6                  # random square crops (+ random flip) per render
-SHORTEN = ("Rewrite this character description as an image prompt: a comma-separated list of at most 40 words. Keep only "
-           "what can be seen (gender, body, face, hair, clothes, colours, weapon, companion). No names, no story.\n\n")
+TEST_HEROES = ["Mina", "Vindicta", "Viscous", "Kelvin", "Holliday", "Calico", "Sinclair", "Wraith"]
+CROPS = 6  #crops per render
+SHORTEN = ("Rewrite this character description as an image prompt: a comma-separated list of at most 40 words. "
+           "Keep only what can be seen (gender, body, face, hair, clothes, colours, weapon, companion). "
+           "No names, no story.\n\n")
 
 
 def clean(text):
@@ -57,12 +51,14 @@ def captions():
     for name in train_heroes():
         title = name.replace(" and ", " & ")
         for t in (title + "/Lore", title):
-            m = re.search(r"==+ *(Appearance|Design)[^=]*==+\n(.*?)(?=\n==[^=]|\Z)", pages.get(t, {}).get("wikitext", ""), re.S)
+            m = re.search(r"==+ *(Appearance|Design)[^=]*==+\n(.*?)(?=\n==[^=]|\Z)",
+                          pages.get(t, {}).get("wikitext", ""), re.S)
             if m:
                 break
         text = clean(m.group(2))[:2000]
         msgs = [{"role": "user", "content": SHORTEN + text}]
-        ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt", return_dict=True)["input_ids"].to("cuda")
+        ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt",
+                                      return_dict=True)["input_ids"].to("cuda")
         gen = model.generate(ids, max_new_tokens=100, do_sample=False)
         short = re.sub(r"\s+", " ", tok.decode(gen[0, ids.shape[1]:], skip_special_tokens=True)).strip(" .")
         out[name] = f"{TRIGGER}, {short}"
@@ -72,7 +68,6 @@ def captions():
 
 
 def crops(im, n, res, rng):
-    """n random square crops of the painted part of a render (transparent edges -> white), resized to res."""
     from PIL import Image
     im = im.convert("RGBA")
     im = im.crop(im.getchannel("A").getbbox())
@@ -93,9 +88,10 @@ def cache(res):
     from PIL import Image
     from diffusers import StableDiffusionXLPipeline
     caps = json.loads((OUT / "captions.json").read_text(encoding="utf-8"))
-    pipe = StableDiffusionXLPipeline.from_pretrained(HERE / "models" / "sdxl", torch_dtype=torch.float16, variant="fp16", unet=None)
+    pipe = StableDiffusionXLPipeline.from_pretrained(HERE / "models" / "sdxl", torch_dtype=torch.float16,
+                                                     variant="fp16", unet=None)
     pipe.to("cuda")
-    pipe.vae.to(torch.float32)          # the SDXL VAE gives NaNs in fp16
+    pipe.vae.to(torch.float32)  #nans in fp16
     rng = random.Random(0)
     items = []
     for name in train_heroes():
@@ -116,18 +112,19 @@ def train(steps, rank, lr, save_every=500):
     data = torch.load(OUT / "cache.pt")
     items, res = data["items"], data["res"]
     noise_sched = DDPMScheduler.from_pretrained(HERE / "models" / "sdxl", subfolder="scheduler")
-    unet = UNet2DConditionModel.from_pretrained(HERE / "models" / "sdxl", subfolder="unet", torch_dtype=torch.float16, variant="fp16")
+    unet = UNet2DConditionModel.from_pretrained(HERE / "models" / "sdxl", subfolder="unet", torch_dtype=torch.float16,
+                                                variant="fp16")
     unet.requires_grad_(False)
     unet.add_adapter(LoraConfig(r=rank, lora_alpha=rank, init_lora_weights="gaussian",
                                 target_modules=["to_k", "to_q", "to_v", "to_out.0"]))
     params = [p for p in unet.parameters() if p.requires_grad]
     for p in params:
-        p.data = p.data.float()         # LoRA weights train in fp32, the frozen base stays fp16
+        p.data = p.data.float()  # lora in fp32
     unet.enable_gradient_checkpointing()
     unet.to("cuda").train()
     print(f"{len(items)} training crops, {sum(p.numel() for p in params) / 1e6:.1f}M LoRA parameters", flush=True)
     opt = torch.optim.AdamW(params, lr=lr, weight_decay=1e-2)
-    sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: min(1.0, (s + 1) / 100))   # 100 warm-up steps, then constant
+    sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: min(1.0, (s + 1) / 100))  # warmup
     scaler = torch.amp.GradScaler("cuda")
     time_ids = torch.tensor([[res, res, 0, 0, res, res]], dtype=torch.float16, device="cuda")
     rng, log, t0, losses = random.Random(0), [], time.time(), []
@@ -156,7 +153,8 @@ def train(steps, rank, lr, save_every=500):
         if step % save_every == 0 or step == steps:
             sd = convert_state_dict_to_diffusers(get_peft_model_state_dict(unet))
             StableDiffusionXLPipeline.save_lora_weights(OUT / f"step{step}", unet_lora_layers=sd)
-            (OUT / "train_log.json").write_text(json.dumps({"rank": rank, "lr": lr, "steps": steps, "log": log}, indent=1))
+            (OUT / "train_log.json").write_text(json.dumps({"rank": rank, "lr": lr, "steps": steps, "log": log},
+                                                           indent=1))
             print("saved", OUT / f"step{step}", flush=True)
 
 

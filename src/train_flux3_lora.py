@@ -1,24 +1,8 @@
-"""Train a Deadlock style LoRA for FLUX 3 Image Klein (5.6B), the stronger model that replaces SDXL for portraits.
-
-    python src/train_flux3_lora.py captions      Qwen3-VL-4B (FLUX 3's own text encoder, it can see images) writes a
-                                             full scene caption of every training image (flux3_lora/captions.json)
-    python src/train_flux3_lora.py cache [--res=1024] [--crops=3]
-                                             crops -> VAE latents, captions -> Qwen3-VL embeddings (flux3_lora/cache.pt)
-    python src/train_flux3_lora.py train [--steps=2000] [--rank=32] [--lr=1e-4] [--save=250] [--resume=step250]
-    add --v2 to any stage for the second version (flux3_lora_v2/): only the 36 renders, their transparent corners
-    filled with their own backdrop colours instead of white, short captions of the character only (so the LoRA has
-    to learn the lighting, colours and backdrops itself), full-portrait crops.
-
-Data: the 36 renders of the non-test heroes (renders/, as for the SDXL LoRA) + 16 pieces of official key art and
-splashes (renders_extra/train/). The 8 test heroes are never seen. Every caption starts with the trigger TRIGGER and
-the kind of picture (3D render on white, or painted key art), then describes the full scene, because FLUX 3 is trained
-on long captions: what the caption names, the LoRA does not have to memorise, so it learns the style.
-
-Training follows the model card: LoRA on the base (undistilled) checkpoint, then used with the distilled one for fast
-generation. Rectified flow: x_t = (1 - s) x0 + s noise, the transformer predicts the velocity noise - x0, with s drawn
-from a logit-normal shifted by the same 6.93 shift the scheduler uses. Base weights are stored in fp8 and computed in
-bf16 (as in generation), the LoRA weights train in fp32, gradient checkpointing keeps the activations small.
-Valve's art, the cache and the LoRA (flux3_lora/) stay out of the repo.
+"""lora for FLUX 3 Klein, trained on the base model and used with the distilled one
+python src/train_flux3_lora.py captions
+python src/train_flux3_lora.py cache --res=1024 --crops=3
+python src/train_flux3_lora.py train --steps=2000 --rank=32 --lr=1e-4 --save=250 [--resume=step250]
+--v2 = renders only, short captions
 """
 import gc
 import json
@@ -32,12 +16,12 @@ from pathlib import Path
 os.environ.setdefault("TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL", "1")
 import torch
 
-HERE = Path(__file__).resolve().parent.parent   # the project folder (the scripts live in src/)
+HERE = Path(__file__).resolve().parent.parent
 BASE = HERE / "models" / "flux3_base"
-V2 = "--v2" in sys.argv        # v2: renders only, coloured backdrops, character-only captions, full-portrait crops
+V2 = "--v2" in sys.argv
 OUT = HERE / "loras" / ("flux3_v2" if V2 else "flux3")
 TRIGGER = "dlkstyle"
-TEST_HEROES = ["Mina", "Vindicta", "Viscous", "Kelvin", "Holliday", "Calico", "Sinclair", "Wraith"]   # as in heroes.py
+TEST_HEROES = ["Mina", "Vindicta", "Viscous", "Kelvin", "Holliday", "Calico", "Sinclair", "Wraith"]
 SHIFT = 6.93
 KIND = {"render": f"{TRIGGER} 3D hero render from the video game Deadlock, on a plain white background.",
         "art": f"{TRIGGER} painted key art from the video game Deadlock."}
@@ -56,7 +40,6 @@ def free():
 
 
 def images():
-    """(key, path, kind, hint) for every training image; hint = the short wiki caption of the hero when we have one."""
     hints = json.loads((HERE / "loras" / "sdxl" / "captions.json").read_text(encoding="utf-8"))
     out = []
     for f in sorted((HERE / "data" / "deadlock" / "renders").glob("*.png")):
@@ -69,17 +52,17 @@ def images():
 
 
 def backdrop_fill(im):
-    """RGBA -> RGB: transparent pixels take a blurred continuation of the render's own painted backdrop."""
+    # fill the transparent parts with a blur of the backdrop
     import numpy as np
     from PIL import Image, ImageFilter
     a = np.asarray(im, dtype=np.float32) / 255
     pre = np.dstack([a[..., :3] * a[..., 3:], a[..., 3:]])
     small = Image.fromarray((pre * 255).astype(np.uint8), "RGBA").resize((64, 64 * im.height // im.width), Image.BOX)
     field = np.zeros_like(np.asarray(small, dtype=np.float32))
-    for r in (2, 4, 8, 16):              # wider and wider blur fills the holes far from the painting
+    for r in (2, 4, 8, 16):
         b = np.asarray(small.filter(ImageFilter.GaussianBlur(r)), dtype=np.float32)
         field = np.where(field[..., 3:] < 8, b, field)
-    rgb = field[..., :3] / np.maximum(field[..., 3:], 1) * 255 * 0.85      # a bit darker than the backdrop
+    rgb = field[..., :3] / np.maximum(field[..., 3:], 1) * 255 * 0.85  #a bit darker
     fill = Image.fromarray(rgb.clip(0, 255).astype(np.uint8), "RGB").filter(ImageFilter.GaussianBlur(3))
     fill = fill.resize(im.size, Image.BICUBIC).filter(ImageFilter.GaussianBlur(im.width / 200))
     out = Image.composite(im.convert("RGB"), fill, im.getchannel("A"))
@@ -89,13 +72,13 @@ def backdrop_fill(im):
 def load_rgb(path, kind):
     from PIL import Image
     im = Image.open(path)
-    if V2:                     # square canvas around the render, empty parts painted in the backdrop colours
+    if V2:
         im = im.convert("RGBA")
         side = max(im.size)
         sq = Image.new("RGBA", (side, side), (0, 0, 0, 0))
         sq.paste(im, ((side - im.width) // 2, 0))
         return backdrop_fill(sq)
-    if kind == "render":       # transparent edges -> white, cropped to the painted part
+    if kind == "render":  # white background
         im = im.convert("RGBA")
         im = im.crop(im.getchannel("A").getbbox())
         bg = Image.new("RGBA", im.size, (255, 255, 255, 255))
@@ -115,7 +98,8 @@ def captions():
             continue
         im = load_rgb(f, kind)
         im.thumbnail((768, 768))
-        text = (ASK2 if V2 else ASK) + (f"\nFor reference, the wiki describes this character as: {hint.split(', ', 1)[-1]}" if hint else "")
+        text = (ASK2 if V2 else ASK) + (f"\nFor reference, the wiki describes this character as: "
+                                        f"{hint.split(', ', 1)[-1]}" if hint else "")
         msgs = [{"role": "user", "content": [{"type": "image", "image": im}, {"type": "text", "text": text}]}]
         inp = proc.apply_chat_template(msgs, tokenize=True, add_generation_prompt=True, return_dict=True,
                                        return_tensors="pt").to("cuda")
@@ -128,9 +112,9 @@ def captions():
 
 
 def crops(im, n, res, rng):
-    """First crop = the whole picture padded to a square (keeps full-body framing), then random square crops; random flip."""
+    # first crop is the whole picture
     from PIL import Image
-    if V2:                     # full portrait, its mirror, and a top-anchored 85% crop that keeps the head
+    if V2:  # full, mirrored, and the top 85%
         s = int(im.width * 0.85)
         top = im.crop(((im.width - s) // 2, 0, (im.width + s) // 2, s))
         full = im.resize((res, res), Image.LANCZOS)
@@ -186,7 +170,7 @@ def train(steps, rank, lr, save_every, test=False, resume=None):
     tr.add_adapter(LoraConfig(r=rank, lora_alpha=rank, init_lora_weights="gaussian",
                               target_modules=["to_q", "to_k", "to_v", "to_out.0", "linear_in", "linear_out"]))
     start = 0
-    if resume:                         # continue from a saved checkpoint (fresh optimizer, short warm-up again)
+    if resume:
         from diffusers.loaders.lora_pipeline import Flux3LoraLoaderMixin
         from peft.utils import set_peft_model_state_dict
         sd = Flux3LoraLoaderMixin.lora_state_dict(OUT / resume)
@@ -211,12 +195,12 @@ def train(steps, rank, lr, save_every, test=False, resume=None):
     torch.cuda.reset_peak_memory_stats()
     for step in range(start + 1, steps + 1):
         it = items[rng.randrange(len(items))]
-        x0 = it["latent"][None].cuda().float().flatten(2).transpose(1, 2)      # (1, seq, C) tokens
+        x0 = it["latent"][None].cuda().float().flatten(2).transpose(1, 2)
         emb = embeds[it["key"]][None].cuda()
         txt_ids = torch.cartesian_prod(torch.arange(1), torch.arange(1), torch.arange(1),
                                        torch.arange(emb.shape[1])).float().cuda()
         noise = torch.randn(x0.shape, generator=gen).cuda()
-        u = torch.sigmoid(torch.randn(1, generator=gen)).cuda()               # logit-normal, then the 6.93 shift
+        u = torch.sigmoid(torch.randn(1, generator=gen)).cuda()  #logit normal + shift
         s = SHIFT * u / (1 + (SHIFT - 1) * u)
         xt = (1 - s) * x0 + s * noise
         with torch.autocast("cuda", dtype=torch.bfloat16):
@@ -229,7 +213,8 @@ def train(steps, rank, lr, save_every, test=False, resume=None):
         losses.append(loss.item())
         if test or step % 25 == 0:
             el = time.time() - t0
-            row = {"step": step, "loss": round(sum(losses) / len(losses), 4), "s_per_step": round(el / (step - start), 2),
+            row = {"step": step, "loss": round(sum(losses) / len(losses), 4),
+                   "s_per_step": round(el / (step - start), 2),
                    "peak_gb": round(torch.cuda.max_memory_allocated() / 2**30, 1)}
             log.append(row); losses = []
             print(row, f"eta {(steps - step) * el / (step - start) / 60:.0f} min", flush=True)
@@ -251,4 +236,5 @@ if __name__ == "__main__":
         cache(int(opts.get("res", 1024)), int(opts.get("crops", 3)))
     elif stage in ("train", "test"):
         train(int(opts.get("steps", 10 if stage == "test" else 2000)), int(opts.get("rank", 32)),
-              float(opts.get("lr", 1e-4)), int(opts.get("save", 250)), test=stage == "test", resume=opts.get("resume"))
+              float(opts.get("lr", 1e-4)), int(opts.get("save", 250)), test=stage == "test",
+              resume=opts.get("resume"))

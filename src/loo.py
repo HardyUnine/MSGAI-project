@@ -1,19 +1,7 @@
-"""Leave-one-out test: can the generator rebuild a hero it has never been shown?
-
-    python src/loo.py tfidf            8 test heroes x 3 seeds = 24 heroes, compared with the real ones
-    python src/loo.py tfidf --rescore  re-compare the saved heroes (no GPU)
-
-The test heroes are SETTINGS["test_heroes"] in heroes.py: their pages, and every wiki section that names them, never
-reach the model. For each one we send a request made from its wiki description WITHOUT its name
-("A hero: a psychic sea anemone whose home in the Bermuda Triangle ...") and compare what comes back with the real hero:
-
-  faction_match   the generated faction is the real hero's faction
-  lore_recall     share of the real hero's lore pages (places, groups, events) that the generated story also uses
-  word_recall     share of the real backstory's content words (5+ letters) that the generated story also uses
-  name_leak       the model wrote the real hero's name, i.e. it knew the hero already (memorised, not rebuilt)
-
-This is the only test with a real reference answer, so it is a sanity check for the other scores.
-Results are appended to loo.csv.
+"""leave-one-out test on the 8 hidden test heroes
+python src/loo.py <name>            (8 heroes x 3 seeds)
+python src/loo.py <name> --rescore
+we ask for each test hero with its description but not its name, and compare with the real one
 """
 import csv
 import json
@@ -25,12 +13,12 @@ from pathlib import Path
 import score as S
 from heroes import CHUNKS, PAGES, SETTINGS, as_list
 
-HERE = Path(__file__).resolve().parent.parent   # the project folder (the scripts live in src/)
+HERE = Path(__file__).resolve().parent.parent
 SEEDS = [0, 1, 2]
 TEST = SETTINGS["test_heroes"]
 BY_TITLE = {p["title"]: p for p in PAGES}
 
-# faction name or alias -> the faction's page title
+#faction name/alias -> page
 FACTION_OF = {}
 for p in PAGES:
     if "Groups" in as_list(p.get("categories")) and p["title"] not in ("Brands", "Magical creatures"):
@@ -56,7 +44,6 @@ def content_words(text, drop=()):
 
 
 def gold(hero):
-    """The real hero: a nameless description to ask for, and what a faithful answer should contain."""
     own = [hero] + [a for a in as_list(BY_TITLE[hero].get("aliases")) if len(a) > 3]
     mask = re.compile(r"\b(" + "|".join(re.escape(n) for n in own) + r")\b")
     intro = next(x for t, x in CHUNKS if t == f"{hero} > Intro")
@@ -72,7 +59,7 @@ def gold(hero):
     return {
         "hero": hero,
         "request": f"A hero: {desc[0].upper() + desc[1:]}.",
-        "faction": best if counts[best] >= 2 else None,           # None = no clear faction in the lore
+        "faction": best if counts[best] >= 2 else None,  # None if no clear faction
         "lore_pages": sorted({page for term, page in S.LORE_TERMS.items() if S.has_word(term, lore)}),
         "words": sorted(content_words(official, drop=[n.lower() for n in own])),
         "names": own,
@@ -111,7 +98,7 @@ def main():
         rows = [json.loads(line) for line in open(path, encoding="utf-8")]
     else:
         import heroes as gen
-        for arg in sys.argv[2:]:          # --set key=value: change one setting for this run only (same as score.py)
+        for arg in sys.argv[2:]:  # same as score.py
             if arg.startswith("--set="):
                 key, value = arg[len("--set="):].split("=", 1)
                 try:
@@ -123,10 +110,11 @@ def main():
         for hero, g in golds.items():
             for seed in SEEDS:
                 t = time.time()
-                out, text, sources = gen.make_hero(g["request"], seed)   # no avoid-list: each case is independent
+                out, text, sources = gen.make_hero(g["request"], seed)
                 rows.append({"hero": hero, "seed": seed, "seconds": round(time.time() - t, 1), "request": g["request"],
                              "sources": sources, "hero_out": out, "raw": text, "settings": gen.SETTINGS})
-                print(f"{hero} seed {seed}: {out.get('name') if isinstance(out, dict) else 'INVALID'} ({rows[-1]['seconds']}s)")
+                print(f"{hero} seed {seed}: {out.get('name') if isinstance(out, dict) else 'INVALID'} "
+                      f"({rows[-1]['seconds']}s)")
         path.parent.mkdir(exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
             for row in rows:
@@ -157,7 +145,8 @@ def main():
     with open(log, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if new:
-            w.writerow(["time", "label", "valid", "faction_match", "lore_recall", "word_recall", "name_leak", "settings"])
+            w.writerow(["time", "label", "valid", "faction_match", "lore_recall", "word_recall", "name_leak",
+                        "settings"])
         w.writerow([time.strftime("%Y-%m-%d %H:%M"), label + (" (rescore)" if rescore else ""), summary["valid"],
                     summary["faction_match"], summary["lore_recall"], summary["word_recall"], summary["name_leak"],
                     json.dumps(rows[0]["settings"])])

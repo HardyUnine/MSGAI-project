@@ -1,22 +1,17 @@
-# Allow-list: ignore everything, then let in only what a fresh clone needs to run the project.
-# Weights are downloaded (see the README); our LoRAs, Valve's renders and generated images stay local.
+# ignore everything except what's needed
 /*
 
-# Repo files
 !/.gitignore
 !/README.md
 !/LICENSE
 !/requirements.txt
 
-# Code (chat.py and relations.py are old and unused: relations.py calls the paid Claude API)
 !/src/
 /src/chat.py
 /src/relations.py
 
-# Tim's wiki scraper and knowledge-graph scripts, with the snapshots and graphs they made
 !/data_scraping/
 
-# Data the generator reads: the wiki snapshots, world sheets and the relationship sheet (+ Tim's graph it is built from)
 !/data/
 /data/*/*
 !/data/*/pages.jsonl
@@ -26,7 +21,6 @@
 /data/deadlock/graph/*
 !/data/deadlock/graph/relations.jsonl
 
-# Never, even inside allowed folders
 .env
 *.env
 __pycache__/
